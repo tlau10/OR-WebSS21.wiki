@@ -27,9 +27,11 @@ Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg
 6. Verbindung schließen:	exit
 
 #### MariaDB Zugriff mittels SSH
-1. ´´´ mysql -u <user> -p´´´	
-             <user> :	root  |	orweb
-2. PW eingeben	3N473pP=t8cM  |	4dpGn9wH4M98
+1. `mysql -u <user> -p`	
+             Ersetze `<user> ` mit root  oder	orweb
+2. PW eingeben	
+ für root: 3N473pP=t8cM 
+ für orweb: 4dpGn9wH4M98
 3. SHOW DATABASES;		
 4. USE orweb;		
 5. SHOW TABLES;		
