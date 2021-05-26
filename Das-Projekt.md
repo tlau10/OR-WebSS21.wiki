@@ -14,7 +14,7 @@ Folgende Gründe sprachen damals dafür, dass wir die App mithilfe von Vuetify u
 * In der Kombination mit Electron kann die App auch Desktop-Version und nicht nur als Web-Version bereit gestellt werden.
 
 ## Projektumfang (Projectscope)
-Der Projektumfang wird in <a href="https://github.com/tlau10/OR-WebSS21/projects/1">Projects/ORWeb</a> beschrieben
+Der Projektumfang wird in <a href="https://github.com/tlau10/OR-WebSS21/projects/1">Projects/ORWeb</a> beschrieben.
 
 ## Wer sind potenzielle Benutzer der Applikation?
 * Student*innen
