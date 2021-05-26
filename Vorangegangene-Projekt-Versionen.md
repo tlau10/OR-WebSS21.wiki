@@ -1,24 +1,23 @@
-# Vorgegangene Projekt-Versionen
 Die Version sind nach Alter absteigend geordnet.<br>
 (Älteste Version = 1. Überschrift usw.) <br>
 
-## Methodenbank
+# Methodenbank
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 
-## ORAlpha_WS1516
+# ORAlpha_WS1516
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 
-## ORWeb_Teamprojekt_SS17
+# ORWeb_Teamprojekt_SS17
 
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 **************************************************************************************************************************************
-### Zugriff mittels SSH
+## Zugriff mittels SSH
 Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg-konstanz.de freigeschalten werden.
 1. PowerShell öffnen		
 2. Folgendes eingeben, z.B.:	`ssh orweb@141.37.122.49`
-     (Syntax: `ssh user@ip-adresse`		
-                           user: orweb
-                           user: root
+     (Syntax: `ssh user@ip-adresse`	<br>	
+                           user: orweb <br>
+                           user: root<br>
                            ip-adresse: 141.37.122.49
 3. Passwort eingeben:<br>
 	PW für orweb: (4t44K6@8Ka/ <br>
@@ -29,7 +28,7 @@ Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg
 5. Inhalt auflisten:	`ls -al`
 6. Verbindung schließen:	`exit`
 
-#### MariaDB Zugriff mittels SSH
+### MariaDB Zugriff mittels SSH
 1. `mysql -u <user> -p`	<br>
              Ersetze `<user> ` mit root  oder	orweb
 2. PW eingeben	<br>
@@ -42,7 +41,7 @@ Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg
 
 **************************************************************************************************************************************
 
-### Anleitung fürs Lokal laufen lassen auf ORWeb
+## Anleitung fürs Lokal laufen lassen auf ORWeb
 1. `cd ORWeb_Common`
 2. `mvn clean install` (-> Falls hier Fehler auftritt, ist Fehlerbehandlung im Abschnitt "Fehler mvn unbekannt" oder "Fehler java.xml.bind" ersichtlich.)
 3. `cd ../ORWeb_LPS`
@@ -54,10 +53,10 @@ Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg
 9. Tomcat konfigurieren (siehe unten)
 
 
-#### Fehler mvn unbekannt
+### Fehler mvn unbekannt
 https://mkyong.com/java/how-to-set-java_home-on-windows-10/
 
-#### Fehler java.xml.bind
+### Fehler java.xml.bind
 
 in jede pom.xml (also: von ORWeb_Common,ORWeb_Frontend und ORWeb_LPS) zwischen den <dependencies>-Tags hinzufügen:
 "		<dependency>
@@ -66,7 +65,7 @@ in jede pom.xml (also: von ORWeb_Common,ORWeb_Frontend und ORWeb_LPS) zwischen d
 			<version>2.3.2</version>
 		</dependency>"
 
-#### Fehler gulp
+### Fehler gulp
 [TODO Verlinkung zu gulpfile einpflegen]: <> 
 
 a. Falls ihr schon eine lokale gulp Version habt, könnt ihr folgenden Befehl ausführen:
@@ -88,7 +87,7 @@ HINWEISE:
 Ab Version 3.7.0 wird gulp version wieder supported (Stand 27.04.2021)
 
 
-#### Fehler MariaDB
+### Fehler MariaDB
 https://mariadb.org/download/ <br>
 a. Bei Installation PW von root verwenden: 3N473pP=t8cM
 
@@ -106,15 +105,15 @@ g. Folgenden Befehl ausführen: `grant all on orweb.* to orweb@localhost identif
 
 Hinweis: mit den Befehl `select user, password, host from mysql.user;` findet man heraus, welche user in der DB bereits existieren
 
-#### Fehler java.lang.ExceptionInInitializerError bzw. MojoExecutionException
+### Fehler java.lang.ExceptionInInitializerError bzw. MojoExecutionException
 In der ORWeb_Frontend / pom.xml ab zeilen 66-70 ersetzen mit:
-```<dependency>
+`<dependency>
             <groupId>org.projectlombok</groupId>
             <artifactId>lombok</artifactId>
             <version>1.16.22</version>
-        </dependency>```
+        </dependency>`
 
-#### 9. Tomcat konfigurieren
+### 9. Tomcat konfigurieren
 
 a.	RM auf ORWeb_Frontend / Others / Server / Apache / TomCat & JRE auswählen
 
@@ -125,11 +124,11 @@ c.	ORWeb_Frontend /  src/main/java		/  de.htwg.orweb	/ 	OrwebApplication.java ö
 d.	Run As Java Applikation With Configuration ... mit Parameter "passwort" 
 
 
-## Teamprojekt_WS1718
+# Teamprojekt_WS1718
 kein Sourcecode
 
 [TODO Verlinkung zu Doku]: <> 
 
-## MethodenbankSS18
+# MethodenbankSS18
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 
