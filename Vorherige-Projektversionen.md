@@ -118,7 +118,7 @@ Voraussetzung: Bestehende VPN-Verbindung
 #### VNC
 Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.vnc`-Ordner vor. VNC ist Ähnlich wie Remote Desktop Protokoll (RDP) (Remotedesktop Verbindung /TeamViewer). Virtual Network Computing (VNC) ist eine Software, die den Bildschirminhalt eines entfernten Rechners auf einem lokalen Rechner anzeigt und im Gegenzug Tastatur- und Mausbewegungen des lokalen Rechners an den entfernten Rechner sendet. Dadurch hätte man eventuell den Sourcecode am Web-Server debuggen können. Im RZ war leider nicht bekannt, wie die Zugangsdaten für diesen VNC-Server lauten. Nach unseren erfolglosen Versuchen uns eine VNC-Verbindung herzustellen und da die Neukonfigurierung eines VNC-Servers zu viel Zeit in Anspruch nehmen würde, entschlossen wir uns, dass wir im nächsten Schritt versuchen, OR-Web lokal auf unseren eigenen Rechnern laufen zu lassen.
 
-<b>Kurze Anleitung für VNC:</b>
+<i>Kurze Anleitung für VNC:</i>
 1. Download & Installieren: <a href="https://de.softonic.com/download/tigervnc/windows/post-download">https://de.softonic.com/download/tigervnc/windows/post-download</a>
 1. `vncserver -list` : Befehl im PuTTy eingeben; zeigt ein TigerVNC an & aktive Verbindungen an
 1. Befehl fürs Starten des VNC Servers im PuTTy eingeben: `vncserver`
@@ -126,12 +126,12 @@ Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet
 1. Eingabe der IP: `141.37.122.49[:Port]`
 1. Befehl fürs Beenden des VNC-Servers im PuTTy eingeben: `vncserver –kill`
 	
-<b>Unsere Versuche:</b>
+<i>Unsere Versuche:</i>
 1. `xtigervncviewer -SecurityTypes VncAuth -passwd /home/orweb/.vnc/passwd :2` wird vorgeschlagen von VNC-Server nach dem Start
 1. Firewall ganz abschalten: kommt andere Fehlermeldung (Vermutlich weil RZ generell keinen Zugriff ohne Firewall erlaubt)
 1. Firewall Ports 5900, 5800 öffnen
 
-<b>Manual für TigerVNC:</b>	<a href="https://tigervnc.org/doc/vncviewer.html">https://tigervnc.org/doc/vncviewer.html</a>
+<i>Manual für TigerVNC:</i>	<a href="https://tigervnc.org/doc/vncviewer.html">https://tigervnc.org/doc/vncviewer.html</a>
 
 #### .mysql_history
 Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.mysql_history`-Ordner vor. 
