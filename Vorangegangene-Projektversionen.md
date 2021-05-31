@@ -229,6 +229,8 @@ kein Sourcecode
 [TODO Verlinkung zu Doku]: <> 
 
 # MethodenbankSS18
-Im  Excel-Sheet <a href="">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt.
+Im  Excel-Sheet <a href="">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt.<br>
+<br>
+
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 
