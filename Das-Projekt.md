@@ -13,13 +13,22 @@ Folgende Gründe sprachen damals dafür, dass wir die App mithilfe von Vuetify u
 * Man kann damit einfach eine GUI zusammenklicken.
 * In der Kombination mit Electron kann die App auch Desktop-Version und nicht nur als Web-Version bereit gestellt werden.
 
-## Projektumfang (Projectscope)
-Der Projektumfang wird in <a href="https://github.com/tlau10/OR-WebSS21/projects/1">Projects/ORWeb</a> beschrieben.
-
 ## Wer sind potenzielle Benutzer der Applikation?
 * Student*innen
 * Professor*innen
 * Wissenschaftliche Mitarbeiter*innen
+
+## Projektumfang (Projectscope)
+Der Projektumfang wird in <a href="https://github.com/tlau10/OR-WebSS21/projects/1">Projects/ORWeb</a> beschrieben.
+
+# Organisation
+Das Projekt wird agil organisiert.
+
+## Meetings
+Meetings werden in Discord gehalten. Meetings innerhalb des Teams werden 1-2 Mal wöchentlich gehalten. Der aktuelle Stand des Projektes wird ca. alle 2 Wochen der Projektauftraggeberin präsentiert.
+
+## Versionsverwaltung
+Den Sourcecode-Versionsverwaltung erfolgt mittels <a href="github.com">Github</a>. Wir haben uns für Git entschlossen, da jeder von unserem Team bereits im Zuge anderer Lehrveranstaltungen damit mehr Erfahrungen als mit z.B. SVN sammeln konnten. Da im RZ die Server für Git abgedreht werden, haben wir entschlossen, die Plattform <a href="github.com">Github</a> für dieses Projekt zu nutzen. Pro Aufgabe soll ein eigener Branch im Repository erstellt werden.  Wenn eine Aufgabe erledigt ist, dann wird ein Merge zu dem dev-Branch gemacht. Anschließend wird getestet, ob im dev-Branch die Ausführung funktioniert. Wenn es funktioniert wie gewünscht, dann wird ein Merge zu master-Branch gemacht.
 
 # Verwendetete Resourcen
 <table>
