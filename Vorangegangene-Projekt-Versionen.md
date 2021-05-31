@@ -2,20 +2,80 @@ Die Version sind nach Alter absteigend geordnet.<br>
 (Älteste Version = 1. Überschrift usw.) <br>
 
 # Methodenbank
-[TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
+Die <a href="https://github.com/tlau10/Methodenbank">Methodenbank</a> wurde uns anfangs zur Verfügung gestellt. 
+Im  Excel-Sheet <a href="">Refactoring OR-Software</a> kann im Tabellenblatt "Übersicht" ein erster Überblick gewonnen werden.
+[TODO Verlinkung zu Excel]: <> 
 
 # ORAlpha_WS1516
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 
 # ORWeb_Teamprojekt_SS17
-
+Einen weiteren Überblick ist im Excel-Sheet <a href="">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. 
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
+## Wichtigsten Daten auf einen Blick
+
+<br>
+<table>
+<tr>
+  <td>IP-Adresse</td>
+  <td> <a href="http://141.37.122.49/">http://141.37.122.49/</a></td>
+</tr>
+<tr>
+  <td>Web-Seite</td>
+  <td> <a href="http://or.in.htwg-konstanz.de/">http://or.in.htwg-konstanz.de/</a></td>
+</tr>
+<tr>
+  <td>Login-Daten für ORWeb</td>
+  <td>admin@orweb.de <br> pw: ".h7;KE!3d6\*+RVzb"</td>
+</tr>
+<tr>
+  <td>SSH</td>
+  <td>
+     <table>
+        <tr>
+           <th> user</th>
+           <th> pw</th>
+        </tr>
+        <tr>
+           <td>root</td>
+           <td>37j36g=fo)4)</td>
+        </tr>
+        <tr>
+           <td>orweb</td>
+           <td>(4t44K6@8Ka/</td>
+        </tr>
+ </table>
+  </td>
+</tr>
+<tr>
+  <td>Maria DB</td>
+  <td>
+     <table>
+        <tr>
+           <th> user</th>
+           <th> pw</th>
+        </tr>
+        <tr>
+           <td>root</td>
+           <td>3N473pP=t8cM</td>
+        </tr>
+        <tr>
+           <td>orweb</td>
+           <td>4dpGn9wH4M98</td>
+        </tr>
+   </table>
+  </td>
+</tr>
+
+</table>
+<br>
+
 **************************************************************************************************************************************
 ## Zugriff mittels SSH
 Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg-konstanz.de freigeschalten werden.
 1. PowerShell öffnen		
 2. Folgendes eingeben, z.B.:	`ssh orweb@141.37.122.49`
-     (Syntax: `ssh user@ip-adresse`	<br>	
+     (Syntax: `ssh user@ip-adresse`)	<br>	
                            user: orweb <br>
                            user: root<br>
                            ip-adresse: 141.37.122.49
@@ -28,6 +88,18 @@ Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg
 5. Inhalt auflisten:	`ls -al`
 6. Verbindung schließen:	`exit`
 
+### Login mittels PuTTy
+Falls man die SSH-Verbindung öfters benötigt, kann man mittels PuTTy sich schneller einloggen.
+Voraussetzung: Bestehende VPN-Verbindung
+1. Download <a href="https://www.putty.org/">PuTTy</a>
+2. PuTTy installieren
+3. PuTTy Verknüpfung senden an Desktop
+4. Rechte Maustaste auf PuTTy Verknüpfung / Eigenschaften auswählen
+5. Bei Ziel folgendes eintragen: `"[Speicherpfad_von_putty.exe]" [user]@[ip-adresse] -pw [pw]` <br>
+(z.B. `"C:\Program Files\PuTTY\putty.exe" root@141.37.122.49 -pw 37j36g=fo)4)`)
+6. Übernehmen / OK
+7. Doppelklick auf die eben eingerichtete Verknüpfung, um die Verbindung aufzubauen.
+
 ### MariaDB Zugriff mittels SSH
 1. `mysql -u <user> -p`	<br>
              Ersetze `<user> ` mit root  oder	orweb
@@ -38,6 +110,33 @@ Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg
 4. `USE orweb;`		
 5. `SHOW TABLES;`		
 6. `SELECT * FROM user;`	
+
+### Aufgetretene Probleme & weitere gewonnene Erkenntnisse
+#### Hauptproblem
+Öffnet man die Webseite von ORWeb im Browser und navigiert man zu Administration/Login, so wird man aufgefordert die E-Mail-Adresse und Passwort einzugeben. Versucht man diese Daten einzugeben, wird die Fehlermeldung "invalid credentials" geworfen.
+
+#### VNC
+Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.vnc`-Ordner vor. VNC ist Ähnlich wie Remote Desktop Protokoll (RDP) (Remotedesktop Verbindung /TeamViewer). Virtual Network Computing (VNC) ist eine Software, die den Bildschirminhalt eines entfernten Rechners auf einem lokalen Rechner anzeigt und im Gegenzug Tastatur- und Mausbewegungen des lokalen Rechners an den entfernten Rechner sendet. Dadurch hätte man eventuell den Sourcecode am Web-Server debuggen können. Im RZ war leider nicht bekannt, wie die Zugangsdaten für diesen VNC-Server lauten. Nach unseren erfolglosen Versuchen uns eine VNC-Verbindung herzustellen und da die Neukonfigurierung eines VNC-Servers zu viel Zeit in Anspruch nehmen würde, entschlossen wir uns, dass wir im nächsten Schritt versuchen, OR-Web lokal auf unseren eigenen Rechnern laufen zu lassen.
+
+<b>Kurze Anleitung für VNC:</b>
+1. Download & Installieren: <a href="https://de.softonic.com/download/tigervnc/windows/post-download">https://de.softonic.com/download/tigervnc/windows/post-download</a>
+1. `vncserver -list` : Befehl im PuTTy eingeben; zeigt ein TigerVNC an & aktive Verbindungen an
+1. Befehl fürs Starten des VNC Servers im PuTTy eingeben: `vncserver`
+1. Zugriff mittels VNC Viewer: Starte VNC Viewer auf eigenen PC
+1. Eingabe der IP: `141.37.122.49[:Port]`
+1. Befehl fürs Beenden des VNC-Servers im PuTTy eingeben: `vncserver –kill`
+	
+<b>Unsere Versuche:</b>
+1. `xtigervncviewer -SecurityTypes VncAuth -passwd /home/orweb/.vnc/passwd :2` wird vorgeschlagen von VNC-Server nach dem Start
+1. Firewall ganz abschalten: kommt andere Fehlermeldung (Vermutlich weil RZ generell keinen Zugriff ohne Firewall erlaubt)
+1. Firewall Ports 5900, 5800 öffnen
+
+<b>Manual für TigerVNC:</b>	<a href="https://tigervnc.org/doc/vncviewer.html">https://tigervnc.org/doc/vncviewer.html</a>
+
+#### .mysql_history
+Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.mysql_history`-Ordner vor. 
+Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich. Im Excel-Sheet <a href="">Refactoring OR-Software</a> / Tabellenblatt OR_Web_SS17_MariaDB sind alle Passwörter aufgelistet, die wir probiert aufgelistet hatten. 
+[TODO Verlinkung zu Excel]: <> 
 
 **************************************************************************************************************************************
 
@@ -130,5 +229,6 @@ kein Sourcecode
 [TODO Verlinkung zu Doku]: <> 
 
 # MethodenbankSS18
+Im  Excel-Sheet <a href="">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt.
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 
