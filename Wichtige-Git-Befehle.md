@@ -1,4 +1,4 @@
-# Wichtigsten Git-Befehle im Terminal
+# Wichtige Git-Befehle fürs Terminal
 
 Voraussetzung:
 * Gewünschtes Git-Repo geclont
@@ -47,5 +47,5 @@ Bei einem "Merge conflict" kann `git status`  oder `git diff [master] [name_von_
 ## Letzten Commit rückgängig machen, wenn noch <i>nicht</i> gepusht wurde
 `git reset --soft HEAD~1`
 
-# Wichtigste Git-Befehle via VisualStudio Code
+# Wichtige Git-Befehle für VisualStudio Code
 [ToDo]: <>
