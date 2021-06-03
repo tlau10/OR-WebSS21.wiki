@@ -48,4 +48,8 @@ Bei einem "Merge conflict" kann `git status`  oder `git diff [master] [name_von_
 `git reset --soft HEAD~1`
 
 # Wichtige Git-Befehle für VisualStudio Code
-[ToDo]: <>
+## Einrichten von Git Repo + Commit + Push
+<a href="https://youtu.be/3Tn58KQvWtU">https://youtu.be/3Tn58KQvWtU</a>
+
+## Arbeiten mit Shortcut: Strg+Shift+P
+<a href="https://youtu.be/ghL-KlAhBnc?t=1980">https://youtu.be/ghL-KlAhBnc?t=1980</a>
