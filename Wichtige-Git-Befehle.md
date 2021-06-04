@@ -47,7 +47,7 @@ Anschließend in <i>main</i>-Branch zusammenführen
 1. `git checkout main`
 1. `git merge dev`
 
-Änderungen die auf <i>main</i>-Branch nach dem Merge getätigt wurden wieder auf den <i>dev</i>-Branch synchronisieren
+Änderungen die auf dem <i>main</i>-Branch nach dem Merge getätigt wurden wieder auf den <i>dev</i>-Branch synchronisieren
 1. `git checkout dev`
 1. `git rebase main`
 
