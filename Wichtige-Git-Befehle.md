@@ -44,16 +44,11 @@ Wie in <a href="https://github.com/tlau10/OR-WebSS21/wiki/Das-Projekt#organisati
 Bei einem "Merge conflict" kann `git status`  oder `git diff [master] [name_von_branch_von_dem_Änderungen_übernommen_werden_sollen]` in der Commandozeile ausgeführt werden, um nähere Details dazu zu erfahren. Falls man vorab schon vermutet, dass es zu einem Merge Conflict kommt, wäre es empfehlenswert, den Branch mittels Visual Studio Code zu mergen, da man dort besser sehen kann, welche Änderungen übernommen werden sollen und welche nicht.
 
 ## Letzten Commit rückgängig machen, wenn bereits gepusht wurde
-1. `git reset --hard [commit_hash]`
-1. `git commit -m "revert"`
-1. `git push -f origin main`<br>
-
-## Letzten Commit rückgängig machen, wenn bereits gepusht wurde
 1. `git revert <commit hash>`
 1. `git commit -m "revert"`
 1. `git push`
 
-##Head auf älteren Commit setzen
+## Head auf älteren Commit setzen(um mehrere, bereits gepushte Commits rückgängig zu machen)
 1. `git reset --hard <commit_hash_von_neuem_Head>`
 1. `git push -f origin <branch_name>`<br>
 
