@@ -42,7 +42,8 @@ Bei einem "Merge conflict" kann `git status`  oder `git diff [master] [name_von_
 ## Letzten Commit rückgängig machen, wenn bereits gepusht wurde
 1. `git reset --hard [commit_hash]`
 1. `git commit -m "revert"`
-1. `git push origin -f`
+1. `git push -f origin main`<br>
+
 Alternative:
 1. `git revert <commit hash>`
 1. `git commit -m "revert"`
