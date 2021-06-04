@@ -47,6 +47,10 @@ Anschließend in <i>main</i>-Branch zusammenführen
 1. `git checkout main`
 1. `git merge dev`
 
+Änderungen die auf <i>main</i>-Branch nach dem Merge getätigt wurden wieder auf den <i>dev</i>-Branch synchronisieren
+1. `git checkout dev`
+1. `git rebase main`
+
 ## Letzten Commit rückgängig machen, wenn bereits gepusht wurde
 1. `git revert <commit_hash>`
 1. `git commit -m "revert"`
