@@ -21,6 +21,10 @@ Voraussetzung:
 <td> git status</td>
 <td> aktuellen Stand zu Änderungen, Branches, Commits anzeigen lassen </td>
 </tr>
+<tr>
+<td> git log</td>
+<td>alle commits anzeigen</td>
+</tr>
 </table>
 
 
