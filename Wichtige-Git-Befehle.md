@@ -29,22 +29,26 @@ Voraussetzung:
 
 
 ## Neuen Branch erstellen
-Wie in <a href="https://github.com/tlau10/OR-WebSS21/wiki/Das-Projekt#organisation">Projekt/Organisation</a> bereits erwähnt, wird je Aufgabe ein neuer Branch erstellt.
-1.  Letzte Änderungen auf den Master-Branch ziehen:
-`git pull`
+Wie in <a href="https://github.com/tlau10/OR-WebSS21/wiki/Das-Projekt#organisation">Projekt/Organisation</a> bereits erwähnt, wird je Aufgabe ein neuer Branch aus dem <i>dev</i>-Branch erstellt.
+1.  Auf den <i>dev</i> Branch wechseln:
+'git checkout dev'
 2.  Neuen Branch erstellen und in diesen Branch wechseln:
-`git checkout -b [name_vom_neuen_branch]`
+`git checkout -b <name_vom_neuen_branch>`
 3.  Neuen Branch auf Git pushen:
-`git push origin [name_vom_neuen_branch]`
+`git push --set-upstream origin <name_vom_neuen_branch>`
 
-## Branches zusammenführen
-1. In den Master-Branch wechseln: `git checkout master`
-1. Zusammenführung (Merge) von einem Branch in den Master: `git merge [name_von_branch_von_dem_Änderungen_übernommen_werden_sollen]`<br>
+## Branches in <i>dev</i>-Branch zusammenführen
+1. In den <i>dev</i>-Branch wechseln: `git checkout dev`
+1. Zusammenführung (Merge) von einem Branch in den <i>dev</i>-Branch: `git merge <name_von_branch_von_dem_Änderungen_übernommen_werden_sollen>`<br>
 
 Bei einem "Merge conflict" kann `git status`  oder `git diff [master] [name_von_branch_von_dem_Änderungen_übernommen_werden_sollen]` in der Commandozeile ausgeführt werden, um nähere Details dazu zu erfahren. Falls man vorab schon vermutet, dass es zu einem Merge Conflict kommt, wäre es empfehlenswert, den Branch mittels Visual Studio Code zu mergen, da man dort besser sehen kann, welche Änderungen übernommen werden sollen und welche nicht.
 
+Anschließend in <i>main</i>-Branch zusammenführen
+1. 'git checkout main'
+1. 'git merge dev'
+
 ## Letzten Commit rückgängig machen, wenn bereits gepusht wurde
-1. `git revert <commit hash>`
+1. `git revert <commit_hash>`
 1. `git commit -m "revert"`
 1. `git push`
 
