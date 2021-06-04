@@ -53,6 +53,10 @@ Bei einem "Merge conflict" kann `git status`  oder `git diff [master] [name_von_
 1. `git commit -m "revert"`
 1. `git push`
 
+##Head auf älteren Commit setzen
+1. `git reset --hard <commit_hash_von_neuem_Head>`
+1. `git push -f origin <branch_name>`<br>
+
 ## Letzten Commit rückgängig machen, wenn noch <i>nicht</i> gepusht wurde
 `git reset --soft HEAD~1`
 
