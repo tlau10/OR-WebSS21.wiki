@@ -37,6 +37,12 @@ Wie in <a href="https://github.com/tlau10/OR-WebSS21/wiki/Das-Projekt#organisati
 3.  Neuen Branch auf Git pushen:
 `git push --set-upstream origin <name_vom_neuen_branch>`
 
+## Noch <i>nicht</i> gepushten Branch löschen
+1. `git branch -d <name_des_zu_löschenden_Branches>`
+
+## Bereits gepushten Branch löschen
+1. `git push origin --delete <name_des_zu_löschenden_Branches>`
+
 ## Branches in <i>dev</i>-Branch zusammenführen
 1. In den <i>dev</i>-Branch wechseln: `git checkout dev`
 1. Zusammenführung (Merge) von einem Branch in den <i>dev</i>-Branch: `git merge <name_von_branch_von_dem_Änderungen_übernommen_werden_sollen>`<br>
