@@ -17,8 +17,10 @@ Die größte Herausforderungen war hier die Funktionalität, Dateien (Handbuch, 
 ## Ordnerstruktur für herunterladbare Files im public-Ordner
 Im public-Ordner befindet sich 2 Unterordner ( Methoden und Solver).
 Darin werden die Dateien wie folgt abgespeichert: <br>
-NameVersionsNr_Benutzerhandbuch.pdf: enthält Dokumentation für einen Benutzer. <br>
-NameVersionsNr_Dokumentation.pdf: enthält die technische Dokumentation.<br>
-NameVersionsNr_Sourcecode.pdf: enthält den Quellcode der Methode bzw. des Solvers<br>
-Mit Name ist der Name des Solvers bzw. der Methode von der betroffenen Datei gemeint. Der Name enthält keine Leerzeichen und auch zwischen Name und VersionsNr gibt es keine Leerzeichen. Der Name wird ggf. in Camelcase geschrieben.<br>
+
+`<NameVersionsNr>_Benutzerhandbuch.pdf`: enthält Dokumentation für einen Benutzer. <br>
+`<NameVersionsNr>_Dokumentation.pdf`: enthält die technische Dokumentation.<br>
+`<NameVersionsNr>_Sourcecode.pdf`: enthält den Quellcode der Methode bzw. des Solvers<br>
+
+Mit Name ist der Name des Solvers bzw. der Methode von der betroffenen Datei gemeint. Der Name enthält keine Leerzeichen und auch zwischen Name und VersionsNr gibt es keine Leerzeichen. Der Name wird ggf. in Camelcase geschrieben. (z.B.: `InnerbetrieblicheStandortplanung1.1_Benutzerhandbuch.pdf`)<br>
 Dadurch sind alle Dateien, die zu einer Methode bzw. Solver gehören, leichter zu finden.
