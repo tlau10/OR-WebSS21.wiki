@@ -20,7 +20,7 @@ Darin werden die Dateien wie folgt abgespeichert: <br>
 
 `<NameVersionsNr>_Benutzerhandbuch.pdf`: enthält Dokumentation für einen Benutzer. <br>
 `<NameVersionsNr>_Dokumentation.pdf`: enthält die technische Dokumentation.<br>
-`<NameVersionsNr>_Programm.zip`: enthält den Quellcode der Methode bzw. des Solvers<br>
+`<NameVersionsNr>_Programm.zip`: enthält das ausführbare Programm (entweder .jar oder .exe) der Methode bzw. des Solvers<br>
 
 Mit Name ist der Name des Solvers bzw. der Methode von der betroffenen Datei gemeint. Der Name enthält keine Leerzeichen und auch zwischen Name und VersionsNr gibt es keine Leerzeichen. Der Name wird ggf. in Camelcase geschrieben. (z.B.: `InnerbetrieblicheStandortplanung1.1_Benutzerhandbuch.pdf`)<br>
 Dadurch sind alle Dateien, die zu einer Methode bzw. Solver gehören, leichter zu finden.
