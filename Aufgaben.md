@@ -12,15 +12,17 @@ Mittels Klick auf das Icon wird die Seite des Download-Centers an entsprechender
 # DownloadCenter
 ## Layout
 Fürs Downloadcenter haben wir uns auch für eine tabellarische Ansicht der Solver und Methoden entschieden.
+
 ## Funktionalität: Download der Dateien
 Die größte Herausforderungen war hier die Funktionalität, Dateien (Handbuch, technische Dokumentation sowie Sourcecode) herunterladen zu können, herzustellen. Dies wurde schlussendlich gewährleistet durch ein `v-btn` mithilfe der `download`-Property sowie der Verlinkung `:href`, die auf das File, das zwingend im Ordner public (oder einen Unterordner von public) verweist. Die Syntax lautete dann wie folgt: `<v-btn :href="'public/<fileName>'" download>`.
+
 ## Ordnerstruktur für herunterladbare Files im public-Ordner
 Im public-Ordner befindet sich 2 Unterordner ( Methoden und Solver).
 Darin werden die Dateien wie folgt abgespeichert: <br>
 
 `<NameVersionsNr>_Benutzerhandbuch.pdf`: enthält Dokumentation für einen Benutzer. <br>
 `<NameVersionsNr>_Dokumentation.pdf`: enthält die technische Dokumentation.<br>
-`<NameVersionsNr>_Programm.zip`: enthält das ausführbare Programm (entweder .jar oder .exe) der Methode bzw. des Solvers<br>
+`<NameVersionsNr>_Programm.zip`: enthält das ausführbare Programm (entweder .jar oder .exe) der Methode bzw. des Solvers. Wir haben uns dagegen entschieden, zusätzlich den Sourcecode der Methode bzw. des Solvers bereitzustellen, da wir die Applikation so schlank wie möglich halten wollen.<br>
 
-Mit Name ist der Name des Solvers bzw. der Methode von der betroffenen Datei gemeint. Der Name enthält keine Leerzeichen und auch zwischen Name und VersionsNr gibt es keine Leerzeichen. Der Name wird ggf. in Camelcase geschrieben. (z.B.: `InnerbetrieblicheStandortplanung1.1_Benutzerhandbuch.pdf`)<br>
-Dadurch sind alle Dateien, die zu einer Methode bzw. Solver gehören, leichter zu finden.
+Mit <i>Name</i> ist der Name des Solvers bzw. der Methode von der betroffenen Datei gemeint. Der Name enthält keine Leerzeichen und auch zwischen Name und VersionsNr gibt es keine Leerzeichen. Der Name wird ggf. in Camelcase geschrieben. (z.B.: `InnerbetrieblicheStandortplanung1.1_Benutzerhandbuch.pdf`). Dadurch sind alle Dateien, die zu einer Methode bzw. Solver gehören, leichter zu finden.
+
