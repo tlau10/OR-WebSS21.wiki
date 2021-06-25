@@ -32,7 +32,7 @@ ToDo Verlinkungen
   {
         name: "<Methodenname>",
         Kategorie: "<Kategorie_der_Methode>",	   //nach der Kategorie werden die Daten gruppiert 
-        start: "<Methodenname>", 				   //Verlinkungsdaten für Aufruf der vue-Seite
+        start: "<Methodenname>", 	           //Verlinkungsdaten für Aufruf der vue-Seite
         download: "DownloadCenter#<Methodenname>", //Verlinkungsdaten für Aufruf des DownloadCenter.vue (#<Methodenname> verweist auf `:id`-property im DownloadCenter.vue)
       },
 ```
@@ -40,12 +40,12 @@ ToDo Verlinkungen
 ```html
       {
         name: "<Methodenname>",
-        Art: "Methoden",
-        Kategorie: "<Kategorie_der_Methode>",	   //nach der Kategorie werden die Daten gruppiert 
-        start: "<Methodenname>", 				   //Verlinkungsdaten für Aufruf der vue-Seite
+        Art: "Methoden",                                                                //nach der Art werden die Daten gruppiert 
+        Kategorie: "<Kategorie_der_Methode>",	   
+        start: "<Methodenname>", 				                        //Verlinkungsdaten für Aufruf der vue-Seite
         dokumentation: "Methods/<MethodennameVersionsNr>_Dokumentation.[pdf|zip]",	//Technische Dokumentation
         handbuch: "Methods//<MethodennameVersionsNr>_Benutzerhandbuch.[pdf|zip]",	//Benutzerhandbuch
-        download: "Methods/<MethodennameVersionsNr>_Programm.zip", 					//Programm
+        download: "Methods/<MethodennameVersionsNr>_Programm.zip", 			//Programm
       },
 ```
 5. Im Ordner public/Methods werden die Dateien für diese Methode, die später zum Download zur Verfügung stehen sollen, eingepflegt. Dabei sollte die folgende <a href="">Namenskonvention</a> beachtet werden.
@@ -65,7 +65,7 @@ ToDo Verlinkungen
   {
         name: "<Solvername>",
         Kategorie: "<Kategorie_des_Solvers>",	   //nach der Kategorie werden die Daten gruppiert 
-        start: "<Solvername>", 				       //Verlinkungsdaten für Aufruf der vue-Seite
+        start: "<Solvername>", 			   //Verlinkungsdaten für Aufruf der vue-Seite
         download: "DownloadCenter#<Solvername>",   //Verlinkungsdaten für Aufruf des DownloadCenter.vue (#<Solvername> verweist auf `:id`-property im DownloadCenter.vue)
       },
 ```
@@ -73,12 +73,12 @@ ToDo Verlinkungen
 ```html
       {
         name: "<Solvername>",
-        Art: "Solver",
-        Kategorie: "<Kategorie_des_Solvers>",	   //nach der Kategorie werden die Daten gruppiert 
-        start: "<Solvername>", 				   	   //Verlinkungsdaten für Aufruf der vue-Seite
+        Art: "Solver", //nach der Art werden die Daten gruppiert 
+        Kategorie: "<Kategorie_des_Solvers>",	   
+        start: "<Solvername>", 				   	                        //Verlinkungsdaten für Aufruf der vue-Seite
         dokumentation: "Methods/<SolvernameVersionsNr>_Dokumentation.[pdf|zip]",	//Technische Dokumentation
         handbuch: "Methods//<SolvernameVersionsNr>_Benutzerhandbuch.[pdf|zip]",		//Benutzerhandbuch
-        download: "Methods/<SolvernameVersionsNr>_Programm.zip", 					//Programm
+        download: "Methods/<SolvernameVersionsNr>_Programm.zip", 			//Programm
       },
 ```
 
