@@ -9,6 +9,9 @@ Die Spalte "Kurzbeschreibung" wurde aus der Tabelle entfernt, da die Seite anson
 Die Icons (im Bild als Kontrollkästchen angezeigt) wurden von der Seite <a href="https://materialdesignicons.com/">https://materialdesignicons.com/</a> ausgewählt, da diese Seite jede Menge Icons anbietet und auch mithilfe von Suchbegriffen die gewünschten Icons schnell gefunden werden können.
 Mittels Klick auf das Icon wird die Seite des Download-Centers an entsprechender Stelle geöffnet. Im Download-Center kann das Benutzerhandbuch, technische Doku oder die Files der zuvorausgewählten Methode gedownloadet werden.
 
+# Methoden
+In der Applikation werden die nativen Methoden (nicht die Web-Methoden) von Kategorie A aus der Methodenbank vom SS2018 bereitgestellt. Da bei der Ausführung von der .JAR-Datei von Methode Zuordnungsplanung Fehler wirft, haben wir uns entschlossen diese nicht einzubauen. Da die .JAR-Datei von Methode Hotelmanager 5.0 sich aufhängt, sobald man eine Reservierung tätigen will und anschließend auf den Button "Anfrage starten" klickt, wird diese ebenso nicht eingebaut in die Applikation. Alle restlichen nativen Methoden werden zur Verfügung gestellt (siehe Refactoring OR-Software.xls/ Tabellenblatt ORWeb_SS21).
+
 # DownloadCenter
 ## Layout
 Fürs Downloadcenter haben wir uns auch für eine tabellarische Ansicht der Solver und Methoden entschieden.
@@ -16,7 +19,7 @@ Fürs Downloadcenter haben wir uns auch für eine tabellarische Ansicht der Solv
 ## Funktionalität: Download der Dateien
 Die größte Herausforderungen war hier die Funktionalität, Dateien (Handbuch, technische Dokumentation sowie Sourcecode) herunterladen zu können, herzustellen. Dies wurde schlussendlich gewährleistet durch ein `v-btn` mithilfe der `download`-Property sowie der Verlinkung `:href`, die auf das File, das zwingend im Ordner public (oder einen Unterordner von public) verweist. Die Syntax lautete dann wie folgt: `<v-btn :href="'public/<fileName>'" download>`.
 
-## Ordnerstruktur für herunterladbare Files im public-Ordner
+## Ordnerstruktur & Namenskonvention für herunterladbare Files im public-Ordner
 Im public-Ordner befindet sich 2 Unterordner ( Methoden und Solver).
 Darin werden die Dateien wie folgt abgespeichert: <br>
 
