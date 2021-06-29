@@ -34,7 +34,7 @@ Einen weiteren Überblick ist im Excel-Sheet <a href="">Refactoring OR-Software<
         </tr>
         <tr>
            <td>admin@orweb.de </td>
-           <td>.h7;KE!3d6\*+RVzb"</td>
+           <td>.h7;KE!3d6\*+RVzb</td>
         </tr>
       </table>
 </tr>
