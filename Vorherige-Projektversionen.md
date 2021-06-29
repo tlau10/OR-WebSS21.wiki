@@ -26,7 +26,17 @@ Einen weiteren Überblick ist im Excel-Sheet <a href="">Refactoring OR-Software<
 </tr>
 <tr>
   <td>Login-Daten für ORWeb</td>
-  <td>admin@orweb.de <br> pw: ".h7;KE!3d6\*+RVzb"</td>
+  <td>
+      <table>
+        <tr>
+           <th> user</th>
+           <th> pw</th>
+        </tr>
+        <tr>
+           <td>admin@orweb.de </td>
+           <td>.h7;KE!3d6\*+RVzb"</td>
+        </tr>
+      </table>
 </tr>
 <tr>
   <td>SSH</td>
@@ -73,6 +83,7 @@ Einen weiteren Überblick ist im Excel-Sheet <a href="">Refactoring OR-Software<
 **************************************************************************************************************************************
 ## Zugriff mittels SSH
 Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg-konstanz.de freigeschalten werden.
+Hinweis:  Der letzte Commit, laut .git Folder der auf diesem Server liegt, erfolgte am 21.06.2017. Eine aktuellere Version ist <a href="">ORWeb_Teamprojekt_SS17.zip</a> zu finden.<br>
 1. PowerShell öffnen		
 2. Folgendes eingeben, z.B.:	`ssh orweb@141.37.122.49`
      (Syntax: `ssh user@ip-adresse`)	<br>	
@@ -116,7 +127,7 @@ Voraussetzung: Bestehende VPN-Verbindung
 Öffnet man die Webseite von ORWeb im Browser und navigiert man zu Administration/Login, so wird man aufgefordert die E-Mail-Adresse und Passwort einzugeben. Versucht man diese Daten einzugeben, wird die Fehlermeldung "invalid credentials" geworfen.
 
 #### VNC
-Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.vnc`-Ordner vor. VNC ist Ähnlich wie Remote Desktop Protokoll (RDP) (Remotedesktop Verbindung /TeamViewer). Virtual Network Computing (VNC) ist eine Software, die den Bildschirminhalt eines entfernten Rechners auf einem lokalen Rechner anzeigt und im Gegenzug Tastatur- und Mausbewegungen des lokalen Rechners an den entfernten Rechner sendet. Dadurch hätte man eventuell den Sourcecode am Web-Server debuggen können. Im RZ war leider nicht bekannt, wie die Zugangsdaten für diesen VNC-Server lauten. Nach unseren erfolglosen Versuchen uns eine VNC-Verbindung herzustellen und da die Neukonfigurierung eines VNC-Servers zu viel Zeit in Anspruch nehmen würde, entschlossen wir uns, dass wir im nächsten Schritt versuchen, OR-Web lokal auf unseren eigenen Rechnern laufen zu lassen.
+Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.vnc`-Ordner vor. VNC ist ähnlich wie Remote Desktop Protokoll (RDP) (Remotedesktop Verbindung /TeamViewer). Virtual Network Computing (VNC) ist eine Software, die den Bildschirminhalt eines entfernten Rechners auf einem lokalen Rechner anzeigt und im Gegenzug Tastatur- und Mausbewegungen des lokalen Rechners an den entfernten Rechner sendet. Dadurch hätte man eventuell den Sourcecode am Web-Server debuggen können. Im RZ war leider nicht bekannt, wie die Zugangsdaten für diesen VNC-Server lauten. Nach unseren erfolglosen Versuchen uns eine VNC-Verbindung herzustellen und da die Neukonfigurierung eines VNC-Servers zu viel Zeit in Anspruch nehmen würde, entschlossen wir uns, dass wir im nächsten Schritt versuchen, OR-Web lokal auf unseren eigenen Rechnern laufen zu lassen.
 
 <i>Kurze Anleitung für VNC:</i>
 1. Download & Installieren: <a href="https://de.softonic.com/download/tigervnc/windows/post-download">https://de.softonic.com/download/tigervnc/windows/post-download</a>
@@ -140,7 +151,7 @@ Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich.
 
 **************************************************************************************************************************************
 
-## Anleitung fürs Lokal laufen lassen auf ORWeb
+## Anleitung fürs lokale Laufenlassen von ORWeb
 1. `cd ORWeb_Common`
 2. `mvn clean install` (-> Falls hier Fehler auftritt, ist Fehlerbehandlung im Abschnitt "Fehler mvn unbekannt" oder "Fehler java.xml.bind" ersichtlich.)
 3. `cd ../ORWeb_LPS`
@@ -150,7 +161,6 @@ Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich.
 7. `gulp`  (-> Falls hier Fehler auftritt, ist Fehlerbehandlung im Abschnitt "Fehler gulp" ersichtlich.)
 8. `mvn clean install`  (-> Falls hier Fehler auftritt, ist Fehlerbehandlung im Abschnitt "Fehler MariaDB" ersichtlich.)
 9. Tomcat konfigurieren (siehe unten)
-
 
 ### Fehler mvn unbekannt
 https://mkyong.com/java/how-to-set-java_home-on-windows-10/
@@ -229,7 +239,7 @@ kein Sourcecode
 [TODO Verlinkung zu Doku]: <> 
 
 # MethodenbankSS18
-Im  Excel-Sheet <a href="">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt.<br>
+Im  Excel-Sheet <a href="">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt. <br>
 <br>
 
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
