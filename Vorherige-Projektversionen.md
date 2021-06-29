@@ -152,6 +152,7 @@ Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich.
 **************************************************************************************************************************************
 
 ## Anleitung fürs lokale Laufenlassen von ORWeb
+1. Projekt in IDE öffnen
 1. `cd ORWeb_Common`
 2. `mvn clean install` (-> Falls hier Fehler auftritt, ist Fehlerbehandlung im Abschnitt "Fehler mvn unbekannt" oder "Fehler java.xml.bind" ersichtlich.)
 3. `cd ../ORWeb_LPS`
