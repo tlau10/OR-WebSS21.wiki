@@ -2,6 +2,7 @@
 Neuer Aufbau von OR-Web unter Nutzung von Vuetify, damit dieses von künftigen Teamprojekten um weitere Methoden und Solver erweitert werden kann.
 
 ## Allgemeine Informationen
+TODO Projektabgrenzung
 Mithilfe von Electron kann diese Software als Desktop-App umgewandelt werden.
 Teile von ORAlpha vom Teamprojekt SS2018 & ORWeb vom Teamprojekt SS2017 werden übernommen. (Falls wir ORWeb eine aktuellere Version vom Sourcecode erhalten, werden wir versuchen diesen weitestgehend zu übernehmen.)
 Die im Projekt eingepflegten HTML-Files wurden mit den folgenden Validator validiert: https://validator.w3.org/nu/#file
@@ -20,6 +21,7 @@ Folgende Gründe sprachen damals dafür, dass wir die App mithilfe von Vuetify u
 
 ## Projektumfang (Projectscope)
 Der Projektumfang wird in <a href="https://github.com/tlau10/OR-WebSS21/projects/1">Projects/ORWeb</a> beschrieben.
+TODO Projektumfang genauer ausführen 
 
 # Organisation
 Das Projekt wird agil organisiert.
