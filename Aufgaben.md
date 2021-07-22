@@ -18,13 +18,13 @@ https://vuetifyjs.com/en/components/data-tables/#grouping<br>
 * Die Icons für die letzten Spalten wurden von der Seite <a href="https://materialdesignicons.com/">https://materialdesignicons.com/</a> ausgewählt, da diese Seite jede Menge Icons anbietet und auch mithilfe von Suchbegriffen die gewünschten Icons schnell gefunden werden können.
 * Außerdem wird eine Suchleiste bei der Tabelle zur Verfügung gestellt, in der man den Suchbegriff eingeben kann und die Zeile, die den Suchbegriff enthält, angezeigt wird.  
 	* Mögliche Suchbegriffe je View:
-		* Bei Methodenübersicht kann nach Methodennamen gesucht werden
-		* Bei Solverübersicht kann nach Solvernamen gesucht werden
-		* Bei Downloadcenter kann nach Methoden- und Solvernamen gesucht werden 
+		* Bei Methodenübersicht kann nach Methodennamen oder nach Kategorie (z.B. Bestellmengenplanung) gesucht werden
+		* Bei Solverübersicht kann nach Solvernamen oder nach Kategorie (z.B. Interaktive Solver) gesucht werden
+		* Bei Downloadcenter kann nach Methoden- und Solvernamen gesucht werden. Die Suche nach Kategorie ist hier nicht möglich, da wir der Meinung sind, dass die Suche nach Methoden-und Solvernamen ausreichend ist.
 	* Quellen: <br>
 		https://vuetifyjs.com/en/components/data-tables/#custom-filter<br>
 		https://youtu.be/lv-KHdoeSoI?t=2488
-
+  
 Eine weitere Alternative für die tabellarische Ansicht, die wir nicht verwendeten, wäre IndexDB oder Localbase. Dabei werden die Daten in eine Datenbank ausgelagert und dynamisch in den Tabellen geladen werden. Weiterführende Quellen:
  - Für IndexDB: E-Book Titel: Building Progressive Web Applications with Vue.js, Autor: Carlos Rojas, Erscheidungsjahr: 2020, ISBN: 978-1-4842-5333-5  (steht als Download in der HTWG Bib zu Verfügung)
  - Für Localbase: https://www.youtube.com/watch?v=KJnupY2HPCg
