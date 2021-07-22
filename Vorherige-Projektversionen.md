@@ -7,12 +7,14 @@ Im  Excel-Sheet <a href="">Refactoring OR-Software</a> kann im Tabellenblatt "Ü
 [TODO Verlinkung zu Excel]: <> 
 
 # ORAlpha_WS1516
-[TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
+[TODO Sourcecode einpflegen]: <> 
+TODO Text
 
 # ORWeb_Teamprojekt_SS17
 Einen weiteren Überblick ist im Excel-Sheet <a href="">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. 
 [TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
 ## Wichtigsten Daten auf einen Blick
+Die Voraussetzung für den Zugriff auf diese IP-Adresse bzw. Webseite ist eine bestehende VPN-Verbindung zur Hochschule Konstanz sowie ggf. eine Freischaltung dafür vom Rechenzentrum Konstanz (rechenzentrum@htwg-konstanz.de ). 
 
 <br>
 <table>
@@ -162,6 +164,11 @@ Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich.
 7. `gulp`  (-> Falls hier Fehler auftritt, ist Fehlerbehandlung im Abschnitt "Fehler gulp" ersichtlich.)
 8. `mvn clean install`  (-> Falls hier Fehler auftritt, ist Fehlerbehandlung im Abschnitt "Fehler MariaDB" ersichtlich.)
 9. Tomcat konfigurieren (siehe unten)
+10. ORWeb_Frontend / src/main/java  / de.htwg.orweb öffnen
+11. OrwebApplication.java öffnen / Bean Kommentierung aufheben (Zeile 31 - 37) & import Bibliotheken
+12. Rechte Maustaste auf  OrwebApplication.java / Run As / Run Configurations ...
+13. Register "Arguments" / Program arguments: "passwort" /Apply /Run
+
 
 ### Fehler mvn unbekannt
 https://mkyong.com/java/how-to-set-java_home-on-windows-10/
@@ -224,19 +231,21 @@ In der ORWeb_Frontend / pom.xml ab zeilen 66-70 ersetzen mit:
         </dependency>`
 
 ### 9. Tomcat konfigurieren
+Rechte Maustaste auf ORWeb_Frontend / Others / Server / Apache / TomCat & JRE auswählen <br>
+Laut ORWeb_Frontend/READ.ME sind folgende Einstellungen zu setzen:
 
-a.	RM auf ORWeb_Frontend / Others / Server / Apache / TomCat & JRE auswählen
+    Port: 8081
+    Location: /opt/tomcat8
+    Start/Stop: /etc/init.d/tomcat8 start/stop
 
-b.	Tab Server / Server auswählen & starten
 
-c.	ORWeb_Frontend /  src/main/java		/  de.htwg.orweb	/ 	OrwebApplication.java öffnen
-
-d.	Run As Java Applikation With Configuration ... mit Parameter "passwort" 
-
+Weiterführende Quellen:<br>
+https://www.torsten-horn.de/techdocs/jee-tomcat-eclipse.htm<br>
+https://crunchify.com/tomcat-starts-but-home-page-does-not-open-on-browser-with-url-http-localhost8080/
 
 # Teamprojekt_WS1718
 kein Sourcecode
-
+TODO Text
 [TODO Verlinkung zu Doku]: <> 
 
 # MethodenbankSS18
