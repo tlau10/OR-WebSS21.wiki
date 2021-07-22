@@ -31,7 +31,7 @@ Eine weitere Alternative für die tabellarische Ansicht, die wir nicht verwendet
 Da wir so wenig Schnittstellen wie möglich haben wollten, entschlossen wir uns gegen diese Alternativen (IndexDB und Localbase).
 
 # Home
-Die Home bzw. Willkommensseite enthält einen Text, welcher die Applikation kurz beschreibt. Außerdem befindet sich auf der Seite auch ein Karousel (Quelle: https://vuetifyjs.com/en/components/carousels/#cycle), welches dem Nutzer eine erste Orientierung bietet und aufzeigt, wo er was findet.
+Die Home bzw. Willkommensseite enthält einen Text, welcher die Applikation kurz beschreibt. Außerdem befindet sich auf der Seite auch ein Karousel (Quelle: https://vuetifyjs.com/en/components/carousels/#cycle), welches dem Nutzer eine erste Orientierung bietet und aufzeigt, wo er was findet. Dieses Karousel wurde farblich auf das Banner-Logo abgestimmt.
 
 # Methodenübersicht
 ## Aufbau & Gruppierung der Tabelle
@@ -115,3 +115,7 @@ https://stackoverflow.com/questions/63590279/how-to-download-a-file-from-firebas
 
 ### Ausgeblendete Icons
 Ist ein Link für Download des Benutzerhandbuches oder technischen Dokumentation nicht vorhanden, so wird das Icon ausgeblendet (Quelle: https://stackoverflow.com/questions/34469587/how-to-compare-v-if-with-a-value-in-vue-js/34472503).
+
+# Datenschutzerklärung
+Bei der Datenschutzerklärung wurden relevanten Punkte für die Applikation aus der <a href="
+https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung der Hochschule Konstanz</a> übernommen. Da wir keine Logfiles aufzeichnen, werden diese auch nicht in dieser Datenschutzerklärung erwähnt.
