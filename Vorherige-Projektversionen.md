@@ -1,18 +1,17 @@
 Die Version sind nach Alter absteigend geordnet.<br>
 (Älteste Version = 1. Überschrift usw.) <br>
+Ab 23.03.2021 stand uns die Methodenbank zur Verfügung, ab den 22.05.2021 erhielten wir weitere Versionen.
 
 # Methodenbank
 Die <a href="https://github.com/tlau10/Methodenbank">Methodenbank</a> wurde uns anfangs zur Verfügung gestellt. 
-Im  Excel-Sheet <a href="">Refactoring OR-Software</a> kann im Tabellenblatt "Übersicht" ein erster Überblick gewonnen werden.
-[TODO Verlinkung zu Excel]: <> 
+Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> kann im Tabellenblatt "Übersicht" ein erster Überblick gewonnen werden.
 
 # ORAlpha_WS1516
 [TODO Sourcecode einpflegen]: <> 
 TODO Text
 
 # ORWeb_Teamprojekt_SS17
-Einen weiteren Überblick ist im Excel-Sheet <a href="">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. 
-[TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
+Einen weiteren Überblick ist im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. Auch gibt es hierzu eine <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/SS17_ORWeb_technisches_Handbuch.pdf">technische Dokumentation</a>.
 ## Wichtigsten Daten auf einen Blick
 Die Voraussetzung für den Zugriff auf diese IP-Adresse bzw. Webseite ist eine bestehende VPN-Verbindung zur Hochschule Konstanz sowie ggf. eine Freischaltung dafür vom Rechenzentrum Konstanz (rechenzentrum@htwg-konstanz.de ). 
 
@@ -85,7 +84,7 @@ Die Voraussetzung für den Zugriff auf diese IP-Adresse bzw. Webseite ist eine b
 **************************************************************************************************************************************
 ## Zugriff mittels SSH
 Voraussetzung: Zugriff auf den Web-Server kann per E-Mail an klaus.eiermann@htwg-konstanz.de freigeschalten werden.
-Hinweis:  Der letzte Commit, laut .git Folder der auf diesem Server liegt, erfolgte am 21.06.2017. Eine aktuellere Version ist <a href="">ORWeb_Teamprojekt_SS17.zip</a> zu finden.<br>
+Hinweis:  Der letzte Commit, laut .git Folder der auf diesem Server liegt, erfolgte am 21.06.2017. Eine aktuellere Version ist <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/ORWeb_Teamprojekt_SS17.zip">ORWeb_Teamprojekt_SS17.zip</a> zu finden.<br>
 1. PowerShell öffnen		
 2. Folgendes eingeben, z.B.:	`ssh orweb@141.37.122.49`
      (Syntax: `ssh user@ip-adresse`)	<br>	
@@ -148,8 +147,7 @@ Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet
 
 #### .mysql_history
 Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.mysql_history`-Ordner vor. 
-Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich. Im Excel-Sheet <a href="">Refactoring OR-Software</a> / Tabellenblatt OR_Web_SS17_MariaDB sind alle Passwörter aufgelistet, die wir probiert aufgelistet hatten. 
-[TODO Verlinkung zu Excel]: <> 
+Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich. Im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> / Tabellenblatt OR_Web_SS17_MariaDB sind alle Passwörter aufgelistet, die wir probiert aufgelistet hatten. 
 
 **************************************************************************************************************************************
 
@@ -183,7 +181,6 @@ in jede pom.xml (also: von ORWeb_Common,ORWeb_Frontend und ORWeb_LPS) zwischen d
 		</dependency>`
 
 ### Fehler gulp
-[TODO Verlinkung zu gulpfile einpflegen]: <> 
 
 a. Falls ihr schon eine lokale gulp Version habt, könnt ihr folgenden Befehl ausführen:
 `npm uninstall -l gulp `
@@ -194,7 +191,7 @@ c. lokale version von gulp installieren: `npm install --save-dev gulp`
 
 d. Befehl, um Package für neuere Version von runSequence für gulpfile.js zu installieren: `npm install gulp4-run-sequence`
 
-e. gulpfile.js im ORWeb_Frontend mit gulpfile.js von discord/notizen ersetzen 
+e. gulpfile.js im ORWeb_Frontend mit gulpfile.js mit der folgenden aktualisierten Version ersetzen: https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/gulpfile.js
 
 f. Befehl, um Package für neuere Version von folders für gulpfile.js zu installieren:  `npm i gulp-folders-4x` <br>
 
@@ -244,13 +241,9 @@ https://www.torsten-horn.de/techdocs/jee-tomcat-eclipse.htm<br>
 https://crunchify.com/tomcat-starts-but-home-page-does-not-open-on-browser-with-url-http-localhost8080/
 
 # Teamprojekt_WS1718
-kein Sourcecode
-TODO Text
+Von diesem Projekt ist nur Dokumentation vorhanden, aber wir erhielten dazu kein Sourcecode.
 [TODO Verlinkung zu Doku]: <> 
 
 # MethodenbankSS18
-Im  Excel-Sheet <a href="">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt. <br>
-<br>
-
-[TODO Verlinkung zu Excel + Sourcecode einpflegen]: <> 
+Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt.
 
