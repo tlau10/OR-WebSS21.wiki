@@ -10,9 +10,9 @@ Die im Projekt eingepflegten HTML-Files wurden mit den folgenden Validator valid
 ## Warum Vuetify?
 Folgende Gründe sprachen damals dafür, dass wir die App mithilfe von Vuetify umsetzen:
 * Die resultierende App ist Betriebssystem unabhängig.
-* Vuetify ist ein sehr beliebtes Java Scriptframework.
+* Vuetify ist ein sehr beliebtes JavaScript Framework.
 * Man kann damit einfach eine GUI zusammenklicken.
-* In der Kombination mit Electron kann die App auch Desktop-Version und nicht nur als Web-Version bereit gestellt werden.
+* In der Kombination mit Electron kann die App auch als Desktop-Version und nicht nur als Web-Version bereit gestellt werden.
 
 ## Wer sind potenzielle Benutzer der Applikation?
 * Student*innen
