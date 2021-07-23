@@ -44,10 +44,23 @@ Die Methodenübersicht besteht aus einer Tabelle mit 3 Spalten:
 2. Link zur detaillierten Ansicht und
 3. Link zum Downloadcenter.<br>
 
-Gruppierung erfolgt hier nach Kategorie der Methode. 
+Gruppierung erfolgt hier nach Kategorie der Methode.
+
+# Solverübersicht
+## Aufbau & Gruppierung der Tabelle
+Der erste Entwurf sieht wie folgt aus: 
+TODO
+<br> 
+
+Die Solveruebersicht besteht aus einer Tabelle mit 3 Spalten:
+1. Name des Solvers mit Link zur detaillierten Ansicht,
+2. Link zur detaillierten Ansicht und
+3. Link zum Downloadcenter.<br>
+
+Gruppierung erfolgt hier nach Kategorie des Solvers.
 
 ## Features
-Mittels Klick auf das Icon in der 3. Spalte wird die Seite des Downloadcenters an entsprechender Position geöffnet. Im Downloadcenter kann das Benutzerhandbuch, technische Doku oder die Files der zuvorausgewählten Methode heruntergeladen werden.<br>
+Mittels Klick auf das Icon in der 3. Spalte wird die Seite des Downloadcenters an entsprechender Position geöffnet. Im Downloadcenter kann das Benutzerhandbuch, technische Doku oder die Dateien der zuvorausgewählten Methode oder Solver heruntergeladen werden.<br>
 Quellen:
 * Quelle für Verwendung von `id` :<br>
  https://stackoverflow.com/questions/24739126/scroll-to-a-specific-element-using-html<br>
