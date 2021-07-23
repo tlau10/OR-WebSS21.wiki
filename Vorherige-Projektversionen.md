@@ -4,14 +4,28 @@ Ab 23.03.2021 stand uns die Methodenbank zur Verfügung, ab den 22.05.2021 erhie
 
 # Methodenbank
 Die <a href="https://github.com/tlau10/Methodenbank">Methodenbank</a> wurde uns anfangs zur Verfügung gestellt. 
-Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> kann im Tabellenblatt "Übersicht" ein erster Überblick gewonnen werden.
+Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> kann im Tabellenblatt "Methodenbank_ALT_Übersicht" ein erster Überblick gewonnen werden. Im Tabellenblatt "Methodenbank_ALT_Solver" analysierten wir folgende Details über die Solver:
+* Funktionert der Solver?
+* Gibt es eine dazugehörige Doku?
+* Wo ist die Ausführungsdatei des Solvers zu finden?
+* Ist der Sourcecode kommentiert?
+* In welcher Programmiersprache ist der Solver geschrieben worden?
+* Gibt es für den Solvern Java Code bzw. Bibliotheken? (Ursprünglich wollten wir die Methodenbank in Java refactoren)
+Auch für Methoden wurde eine Analyse im Tabellenblatt "Methodenbank_ALT_Methoden" durchgeführt. Spalte A+B zeigt die Ordnerstruktur vom Ordner Datei. In Spalte C+D ist die Ordnerstruktur im Ordner Methoden aufgelistet. In Spalte G ist die Ordnerstruktur so wie in der OR_Alpha.exe bzw. im or-alpha.xml abgebildet. Im ersten Schritt viel auf, dass sich im Ordner Methoden einige Methoden doppelt vorkommen (Spalte C: orange gekennzeichnet). Anschließend wurde identifiziert, welche Methoden in OR_Alpha eingepflegt wurden und welche nicht (Spalte E: rot markiert, falls Methode nicht in OR_Alpha enthalten ist). Danach analysierten wir folgende weitere Details:
+* Ist die Methode eine Native oder Web-Methode?
+* Wo ist die Ausführungsdatei des Solvers zu finden?
+* In welcher Programmiersprache wurde die Methode geschrieben?
+* Gibt es sonstige Auffälligkeiten?
+
+[TODO Verlinkung zu Methodenbank]: <> (Kommentar)
 
 # ORAlpha_WS1516
-[TODO Sourcecode einpflegen]: <> 
+[TODO Verlinkung zu ORAlpha_WS1516]: <> (Kommentar)
 TODO Text
 
 # ORWeb_Teamprojekt_SS17
-Einen weiteren Überblick ist im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. Auch gibt es hierzu eine <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/SS17_ORWeb_technisches_Handbuch.pdf">technische Dokumentation</a>.
+Einen weiteren Überblick ist im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. Auch gibt es hierzu eine <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/SS17_ORWeb_technisches_Handbuch.pdf">technische Dokumentation</a>. Das ORWeb_Teamprojekt_SS17 inkl. Sourcecode steht <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/ORWeb_Teamprojekt_SS17.zip">hier</a>als ZIP-Datei zum Download zur Verfügung.
+
 ## Wichtigsten Daten auf einen Blick
 Die Voraussetzung für den Zugriff auf diese IP-Adresse bzw. Webseite ist eine bestehende VPN-Verbindung zur Hochschule Konstanz sowie ggf. eine Freischaltung dafür vom Rechenzentrum Konstanz (rechenzentrum@htwg-konstanz.de ). 
 
@@ -242,8 +256,10 @@ https://crunchify.com/tomcat-starts-but-home-page-does-not-open-on-browser-with-
 
 # Teamprojekt_WS1718
 Von diesem Projekt ist nur Dokumentation vorhanden, aber wir erhielten dazu kein Sourcecode.
-[TODO Verlinkung zu Doku]: <> 
+
+[TODO Verlinkung zu Doku]: <> (Kommentar)
 
 # MethodenbankSS18
-Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18_Solver + Methoden" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und wo Dokumentation vorhanden ist oder fehlt.
+Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und ob dazugehörige Dokumentation vorhanden ist oder fehlt.
 
+[TODO Verlinkung zu MethodenbankSS18]: <> (Kommentar)
