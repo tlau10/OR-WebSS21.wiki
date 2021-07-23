@@ -4,9 +4,9 @@ Hier werden die Designentscheidungen beschrieben, die den Großteil von der Appl
 Auf allen Seiten, außer bei Home-Seite befindet sich oben rechts Breadcrumbs.
 
 Ebenso einigten wir uns darauf, dass Methoden-, Solverübersicht sowie Downloadcenter in einer tabellarischen Form dargestellt wird. Um diese tabellarische Form zu realisieren, gibt es viele verschiedene Möglichkeiten. Die Folgenden haben wir der Reihe nach ausprobiert:
-1. HTML (ToDo Verlinkung): Hier wurde ein `<table>` in HTML-Code erzeugt und die Daten statisch eingetragen.  
-2. HTML + JavaScript (ToDo Verlinkung): Hier wurden die Daten dann ausgelagert in einem JavaScript-Array und in ein `<v-simple-table>` eingefügt. 
-3. V-DataTable (ToDo Verlinkung): V-DataTable bietet viele zusätzliche Funktionen (wie z. B. <a href="https://vuetifyjs.com/en/components/data-tables/#grouping"> Gruppierung von Daten</a>).<br> 
+1. <a href="https://github.com/tlau10/OR-WebSS21/commit/f764991795b70787b19415583d82e488f8bac292#diff-11986d48925a1f513bde4e5b98316877c0a3177827626b94b9428c6bf72d3877">HTML</a>: Hier wurde ein `<table>` in HTML-Code erzeugt und die Daten statisch eingetragen.  
+2. <a href="https://github.com/tlau10/OR-WebSS21/commit/0d3184cb999a0f0074f0f56b4fe0336eef6f6be7">HTML + JavaScript</a>: Hier wurden die Daten dann ausgelagert in einem JavaScript-Array und in ein `<v-simple-table>` eingefügt. 
+3. <a href="https://github.com/tlau10/OR-WebSS21/commit/8f16d00129e7ebe08c421fffbd8c9298911a6964#diff-c9261b1ec82763398b76cc68623254c7c7a7db0d70df77122eb14889f31e5f3d">V-DataTable</a>: V-DataTable bietet viele zusätzliche Funktionen (wie z. B. <a href="https://vuetifyjs.com/en/components/data-tables/#grouping"> Gruppierung von Daten</a>).<br> 
 Da wir uns schlussendlich auf den V-DataTable geeinigt hatten, fällten wir weitere Entscheidungen:
 * Gruppierung wird verwendet<br>
 Quellen:<br>
@@ -78,7 +78,7 @@ https://stackoverflow.com/questions/65761782/vuetify-tree-data-table
 https://jsfiddle.net/arnedesmedt/7my8L42q/?ref=madewithvuejs.com
 
 ### Ordnerstruktur & Namenskonvention für herunterladbare Files im public-Ordner
-Im public-Ordner befindet sich 2 Unterordner ( Methoden und Solver ToDo Link).
+Im public-Ordner befindet sich 2 Unterordner ( <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/public/Methods"> Methods</a> und <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/public/Solver">Solver</a> ).
 Darin werden die Dateien wie folgt abgespeichert: <br>
 
 `<NameVersionsNr>_Benutzerhandbuch.pdf`: enthält Dokumentation für einen Benutzer. <br>
