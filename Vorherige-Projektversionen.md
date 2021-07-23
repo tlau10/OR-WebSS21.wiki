@@ -1,6 +1,6 @@
 Die Version sind nach Alter absteigend geordnet.<br>
 (Älteste Version = 1. Überschrift usw.) <br>
-Ab 23.03.2021 stand uns die Methodenbank zur Verfügung, ab den 22.05.2021 erhielten wir weitere Versionen.
+Notiz für zeitliche Einordnung: Ab 23.03.2021 stand uns die Methodenbank zur Verfügung. Am 13.4.2021 konnten wir auf einen Teil des Projektes (inkl. Sourcecodes) von ORWeb_SS2017 zugreifen. Am 22.04.2021 erhielten wir weitere Versionen: ORAlpha_WS1516, Methodenbank_SS2018 und  Teamprojekt_WS1718. Am 26.05.2021 haben wir einen Abzug vom letzten Stand des GitRepos ORWeb_SS2017 erhalten.
 
 # Methodenbank
 Die <a href="https://github.com/tlau10/Methodenbank">Methodenbank</a> wurde uns anfangs zur Verfügung gestellt. 
@@ -22,7 +22,7 @@ Auch für Methoden wurde eine Analyse im Tabellenblatt "Methodenbank_ALT_Methode
 
 # ORAlpha_WS1516
 [TODO Verlinkung zu ORAlpha_WS1516]: <> (Kommentar)
-TODO Text
+Bei diesem Projekt hatten wir nur in den Sourcecode eingelesen.
 
 # ORWeb_Teamprojekt_SS17
 Einen weiteren Überblick ist im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. Auch gibt es hierzu eine <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/SS17_ORWeb_technisches_Handbuch.pdf">technische Dokumentation</a>. Das ORWeb_Teamprojekt_SS17 inkl. Sourcecode steht <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/ORWeb_Teamprojekt_SS17.zip">hier</a>als ZIP-Datei zum Download zur Verfügung.
