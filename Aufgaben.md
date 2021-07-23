@@ -40,7 +40,7 @@ TODO
 <br> 
 
 Die Methodenübersicht besteht aus einer Tabelle mit 3 Spalten:
-1. Name der Methode mit Link zur detaillierten Ansicht,
+1. Name der Methode mit Link zur detaillierten Ansicht
 2. Link zur detaillierten Ansicht und
 3. Link zum Downloadcenter.<br>
 
@@ -53,7 +53,7 @@ TODO
 <br> 
 
 Die Solveruebersicht besteht aus einer Tabelle mit 3 Spalten:
-1. Name des Solvers mit Link zur detaillierten Ansicht,
+1. Name des Solvers mit Link zur detaillierten Ansicht
 2. Link zur detaillierten Ansicht und
 3. Link zum Downloadcenter.<br>
 
