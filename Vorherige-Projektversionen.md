@@ -11,6 +11,7 @@ Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc
 * Ist der Sourcecode kommentiert?
 * In welcher Programmiersprache ist der Solver geschrieben worden?
 * Gibt es für den Solvern Java Code bzw. Bibliotheken? (Ursprünglich wollten wir die Methodenbank in Java refactoren)
+
 Auch für Methoden wurde eine Analyse im Tabellenblatt "Methodenbank_ALT_Methoden" durchgeführt. Spalte A+B zeigt die Ordnerstruktur vom Ordner Datei. In Spalte C+D ist die Ordnerstruktur im Ordner Methoden aufgelistet. In Spalte G ist die Ordnerstruktur so wie in der OR_Alpha.exe bzw. im or-alpha.xml abgebildet. Im ersten Schritt viel auf, dass sich im Ordner Methoden einige Methoden doppelt vorkommen (Spalte C: orange gekennzeichnet). Anschließend wurde identifiziert, welche Methoden in OR_Alpha eingepflegt wurden und welche nicht (Spalte E: rot markiert, falls Methode nicht in OR_Alpha enthalten ist). Danach analysierten wir folgende weitere Details:
 * Ist die Methode eine Native oder Web-Methode?
 * Wo ist die Ausführungsdatei des Solvers zu finden?
