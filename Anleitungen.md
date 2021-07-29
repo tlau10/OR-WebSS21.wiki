@@ -17,9 +17,8 @@ c. Befehl `cd frontend` ausführen, sodass man sich dann im Ordner `...\OR-WebSS
 d. Applikation auf lokalen Server starten: `npm run serve`<br>
 
 # Anleitung zum Einbinden von Methoden
-ToDo Verlinkungen
-1. Im Ordner views/Methods ein File namens <Methodenname>.vue anlegen. Darin kann der HTML-Code eingepflegt werden.
-2. Route in index.html sowie in App.vue eintragen
+1. Im Ordner <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/src/views/Methods">views/Methods</a> ein File namens <Methodenname>.vue anlegen. Darin kann der HTML-Code eingepflegt werden.
+2. Route in <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/router/index.js">index.js</a> sowie in <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/App.vue">App.vue</a> eintragen
 ```html
  {
     path: '/<Methodenname>',
@@ -27,7 +26,7 @@ ToDo Verlinkungen
     component: () => import(/* webpackChunkName: "about" */ '../views/Methods/<Methodenname>.vue')
   },
 ```
-3. Im Methodenuebersicht.vue das method[]-Array ergänzen mit <br>
+3. Im <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/views/Methodenuebersicht.vue">Methodenuebersicht.vue</a> das method[]-Array ergänzen mit <br>
 ```html 
   {
         name: "<Methodenname>",
@@ -36,7 +35,7 @@ ToDo Verlinkungen
         download: "DownloadCenter#<Methodenname>", //Verlinkungsdaten für Aufruf des DownloadCenter.vue (#<Methodenname> verweist auf `:id`-property im DownloadCenter.vue)
       },
 ```
-4. Auch im DownloadCenter das item[]-Array ergänzen mit <br>
+4. Auch im <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/views/DownloadCenter.vue">DownloadCenter</a> das item[]-Array ergänzen mit <br>
 ```html
       {
         name: "<Methodenname>",
@@ -48,11 +47,11 @@ ToDo Verlinkungen
         download: "Methods/<MethodennameVersionsNr>_Programm.zip", 			//Programm
       },
 ```
-5. Im Ordner public/Methods werden die Dateien für diese Methode, die später zum Download zur Verfügung stehen sollen, eingepflegt. Dabei sollte die folgende <a href="">Namenskonvention</a> beachtet werden.
+5. Im Ordner <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/public/Methods">public/Methods</a> werden die Dateien für diese Methode, die später zum Download zur Verfügung stehen sollen, eingepflegt. Dabei sollte die folgende <a href="https://github.com/tlau10/OR-WebSS21/wiki/Aufgaben#ordnerstruktur--namenskonvention-f%C3%BCr-herunterladbare-files-im-public-ordner">Namenskonvention</a> beachtet werden. 
 
 # Anleitung zum Einbinden von Solver
-1. Im Ordner views/Solver ein File namens <Solvername>.vue anlegen. Darin kann der HTML-Code eingepflegt werden.
-2. Route in index.html sowie in App.vue eintragen
+1. Im Ordner <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/src/views/Solver">views/Solver</a> ein File namens <Solvername>.vue anlegen. Darin kann der HTML-Code eingepflegt werden.
+2. Route in <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/router/index.js">index.js</a> sowie in <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/App.vue">App.vue</a> eintragen
 ```html
  {
     path: '/<Solvername>',
@@ -60,7 +59,7 @@ ToDo Verlinkungen
     component: () => import(/* webpackChunkName: "about" */ '../views/Solver/<Solvername>.vue')
   },
 ```
-3. Im Solveruebersicht.vue das solver[]-Array ergänzen mit
+3. Im <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/views/Solveruebersicht.vue">Solveruebersicht.vue</a> das solver[]-Array ergänzen mit
 ```html 
   {
         name: "<Solvername>",
@@ -69,7 +68,7 @@ ToDo Verlinkungen
         download: "DownloadCenter#<Solvername>",   //Verlinkungsdaten für Aufruf des DownloadCenter.vue (#<Solvername> verweist auf `:id`-property im DownloadCenter.vue)
       },
 ```
-4. Auch im DownloadCenter das Array ergänzen mit
+4. Auch im <a href="https://github.com/tlau10/OR-WebSS21/blob/main/frontend/src/views/DownloadCenter.vue">DownloadCenter</a> das Array ergänzen mit
 ```html
       {
         name: "<Solvername>",
@@ -82,7 +81,7 @@ ToDo Verlinkungen
       },
 ```
 
-5. Im Ordner public/solver werden die Dateien für diese Methode, die später zum Download zur Verfügung stehen sollen, eingepflegt. Dabei sollte die folgende <a href="">Namenskonvention</a> beachtet werden.
+5. Im Ordner <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/public/Solver">public/Solver</a> werden die Dateien für diese Methode, die später zum Download zur Verfügung stehen sollen, eingepflegt. Dabei sollte die folgende <a href="">Namenskonvention</a> beachtet werden.
 
 # Anleitung für *_Programm.zip Dateien
 Sobald das gewünschte _Programm.zip vom DownloadCenter heruntergeladen wurde, kann das Programm entpackt werden (z.B. mithilfe von WinZIP: Rechte Maustaste auf ZIP-Datei/ "Extract to... " auswählen). In dem entzippten Ordner befindet sich entweder eine .EXE- oder .JAR-Datei, die ausgeführt werden kann. Die .EXE-Datei kann einfach mittels Doppelklick geöffnet werden, wohingegen bei der JAR-Datei gilt es weitere Schritte zu beachten (siehe nächste Überschrift). Ggf. muss der Solverpfad in der ausführbaren Datei angepasst werden (siehe Refactoring OR.xls / Tabellenblatt ORWebSS21 kann eingesehen werden, welche Programme dies betrifft). Eine genaue Anleitung dafür befindet sich in der beigefügten READ.ME-Datei.
