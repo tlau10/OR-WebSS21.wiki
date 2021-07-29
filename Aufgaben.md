@@ -27,19 +27,23 @@ https://vuetifyjs.com/en/components/data-tables/#grouping<br>
   
 Eine weitere Alternative für die tabellarische Ansicht, die wir nicht verwendeten, wäre IndexDB oder Localbase. Dabei werden die Daten in eine Datenbank ausgelagert und dynamisch in den Tabellen geladen werden. Weiterführende Quellen:
  - Für IndexDB: E-Book Titel: Building Progressive Web Applications with Vue.js, Autor: Carlos Rojas, Erscheidungsjahr: 2020, ISBN: 978-1-4842-5333-5  (steht als Download in der HTWG Bib zu Verfügung)
- - Für Localbase: https://www.youtube.com/watch?v=KJnupY2HPCg
+ - Für Localbase: https://www.youtube.com/watch?v=KJnupY2HPCg<br>
 Da wir so wenig Schnittstellen wie möglich haben wollten, entschlossen wir uns gegen diese Alternativen (IndexDB und Localbase).
 
 # Home
+Wireframe für Home sieht wie folgt aus:
+![Wireframe für Home](https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Wireframes/Home.png)
 Die Home bzw. Willkommensseite enthält einen Text, welcher die Applikation kurz beschreibt. Außerdem befindet sich auf der Seite auch ein Karousel (Quelle: https://vuetifyjs.com/en/components/carousels/#cycle), welches dem Nutzer eine erste Orientierung bietet und aufzeigt, wo er was findet. Dieses Karousel wurde farblich auf das Banner-Logo abgestimmt.
 
 # Methodenübersicht
 ## Aufbau & Gruppierung der Tabelle
-Der erste Entwurf sieht wie folgt aus: 
-TODO
+Der erste Entwurf (Wireframe für Methodenübersicht) sieht wie folgt aus: 
+![Wireframe für Methodenübersicht](https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Wireframes/Methodenuebersicht.png)
 <br> 
-
-Die Methodenübersicht besteht aus einer Tabelle mit 3 Spalten:
+Wir haben uns dazu entschlossen, dass die Versionsnummer der jeweiligen Methode im Methodennamen aufscheint und zur Zeit keine extra Spalte für die Versionsnummer benötigt wird, weil jede Methode nur einmal vorkommt und nicht mit mehreren Versionen vertreten ist.
+Die Spalte "Kurzbeschreibung" wurde aus der Tabelle entfernt, da die Seite ansonsten zu überladen gewirkt hatte. Außerdem wird mittels Klick auf die Methode die Seite der Methode geöffnet. Diese Methoden-Seite beinhaltet eine Beschreibung.
+Mittels Klick auf das Icon in der 3. Spalte wird die Seite des Download-Centers an entsprechender Stelle geöffnet. Im Download-Center kann das Benutzerhandbuch, technische Doku oder die Files der zuvorausgewählten Methode gedownloadet werden.<br>
+Schlussendlich besteht die Methodenübersicht aus einer Tabelle mit 3 Spalten:
 1. Name der Methode mit Link zur detaillierten Ansicht
 2. Link zur detaillierten Ansicht und
 3. Link zum Downloadcenter.<br>
@@ -59,7 +63,7 @@ Die Solveruebersicht besteht aus einer Tabelle mit 3 Spalten:
 
 Gruppierung erfolgt hier nach Kategorie des Solvers.
 
-## Features
+# Features für Methoden- und Solverübersicht
 Mittels Klick auf das Icon in der 3. Spalte wird die Seite des Downloadcenters an entsprechender Position geöffnet. Im Downloadcenter kann das Benutzerhandbuch, technische Doku oder die Dateien der zuvorausgewählten Methode oder Solver heruntergeladen werden.<br>
 Quellen:
 * Quelle für Verwendung von `id` :<br>
@@ -77,6 +81,9 @@ Quellen:
 
 # Downloadcenter
 ## Aufbau & Gruppierung der Tabelle
+Wireframe fürs Downloadcenter sieht wie folgt aus:
+![Wireframe für Downloadcenter](https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Wireframes/Downloadcenter.png)
+
 Die Tabelle im Downloadcenter besteht aus 4 Spalten:
  1. Name der Methode/Solver mit Link zur detaillierten Ansicht,
  2. Link für Download des Benutzerhandbuches,
@@ -85,9 +92,9 @@ Die Tabelle im Downloadcenter besteht aus 4 Spalten:
 
 Die Gruppierung erfolgt hier nach Typ (also: Methode oder Solver). Wir haben uns gegen eine zusätzliche Gruppierung nach Kategorien entschieden, weil man sonst zu viel herum klickt. Diese zusätzliche Gruppierung hätte mit einer `<v-treeview>` vermutlich umgesetzt werden können.
 - Quellen für `<v-treeview>` in v-data-table:      
-https://vuetifyjs.com/en/components/treeview/#examples
-https://www.npmjs.com/package/v-tree-data-table
-https://stackoverflow.com/questions/65761782/vuetify-tree-data-table
+https://vuetifyjs.com/en/components/treeview/#examples <br>
+https://www.npmjs.com/package/v-tree-data-table <br>
+https://stackoverflow.com/questions/65761782/vuetify-tree-data-table <br>
 https://jsfiddle.net/arnedesmedt/7my8L42q/?ref=madewithvuejs.com
 
 ### Ordnerstruktur & Namenskonvention für herunterladbare Files im public-Ordner
@@ -106,23 +113,23 @@ Die größte Herausforderungen war hier die Funktionalität herzustellen, Dateie
 Die folgenden Umsetzungsalternativen hatten wir verworfen, da die zuvor genannte Lösung am einfachsten und am elegantesten umzusetzen war.
 
 **Axios**<br>
-Quellen:
---> https://www.youtube.com/watch?v=jmwbDWcHH1s
---> https://codepen.io/nigamshirish/pen/ZMpvRa
+Quellen:<br>
+https://www.youtube.com/watch?v=jmwbDWcHH1s<br>
+https://codepen.io/nigamshirish/pen/ZMpvRa<br>
 https://stackoverflow.com/questions/53772331/vue-html-js-how-to-download-a-file-to-browser-using-the-download-tag<br>
 https://medium.com/js-dojo/force-file-download-in-vuejs-using-axios-a7fe1b5dfe7b<br>
 https://www.npmjs.com/package/vue-axios<br>
 https://www.youtube.com/watch?v=UnqTTQSksy0<br>
 
 **Vue Ressource** <br>
-Quellen:
--->https://codepen.io/nigamshirish/pen/ZMpvRa<br>
+Quellen:<br>
+https://codepen.io/nigamshirish/pen/ZMpvRa<br>
 https://javascript.tutorialink.com/how-to-download-a-vue-file-as-pdf-file-in-vuejs/<br>
 https://stackoverflow.com/questions/51073691/how-to-use-links-to-download-pdf-files-in-vue-nuxt<br>
 
 **Firebase**<br>
 Firebase dient zum Speichern von Daten und Dateien. Allerdings bringt diese Möglichkeit den Nachteil mit sich, dass ein Login erforderlich ist.
-Quelle:
+Quelle:<br>
 https://stackoverflow.com/questions/63590279/how-to-download-a-file-from-firebase-storage-in-a-vue-web-app<br>
 <br>
 
@@ -131,4 +138,4 @@ Ist ein Link für Download des Benutzerhandbuches oder technischen Dokumentation
 
 # Datenschutzerklärung
 Bei der Datenschutzerklärung wurden relevanten Punkte für die Applikation aus der <a href="
-https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung der Hochschule Konstanz</a> übernommen. Da wir keine Logfiles aufzeichnen, werden diese auch nicht in dieser Datenschutzerklärung erwähnt.
+https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung der Hochschule Konstanz</a> übernommen. Alle nicht relevanten Absätze für diese Applikation wurden im Sourcecode auskommentiert. Über des jeweiligen Absatzes ist auch eine Begründung, weshalb dieser Absatz für diese Applikation nicht zutrifft, als Kommentar hinterlegt.
