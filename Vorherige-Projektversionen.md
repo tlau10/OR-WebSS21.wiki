@@ -1,6 +1,7 @@
+
 Die Version sind nach Alter absteigend geordnet.<br>
 (Älteste Version = 1. Überschrift usw.) <br>
-Notiz für zeitliche Einordnung: Ab 23.03.2021 stand uns die Methodenbank zur Verfügung. Am 13.4.2021 konnten wir auf einen Teil des Projektes (inkl. Sourcecodes) von ORWeb_SS2017 zugreifen. Am 22.04.2021 erhielten wir weitere Versionen: ORAlpha_WS1516, Methodenbank_SS2018 und  Teamprojekt_WS1718. Am 26.05.2021 haben wir einen Abzug vom letzten Stand des GitRepos ORWeb_SS2017 erhalten.
+Notiz für zeitliche Einordnung: Ab 23.03.2021 stand uns die Methodenbank zur Verfügung. Am 13.4.2021 konnten wir auf einen Teil des Projektes (inkl. Sourcecodes) von ORWeb_SS2017 zugreifen, welche uns von Herrn Eiermann zur Verfügung gestellt wurde. Am 22.04.2021 erhielten von Herrn Önnisan wir weitere Versionen: ORAlpha_WS1516, Methodenbank_SS2018 und  Teamprojekt_WS1718. Am 26.05.2021 haben wir einen Abzug vom letzten Stand des GitRepos ORWeb_SS2017 von Markus Jäckle erhalten.
 
 # Methodenbank
 Die <a href="https://github.com/tlau10/Methodenbank">Methodenbank</a> wurde uns anfangs zur Verfügung gestellt. 
@@ -142,6 +143,28 @@ Voraussetzung: Bestehende VPN-Verbindung
 #### Hauptproblem
 Öffnet man die Webseite von ORWeb im Browser und navigiert man zu Administration/Login, so wird man aufgefordert die E-Mail-Adresse und Passwort einzugeben. Versucht man diese Daten einzugeben, wird die Fehlermeldung "invalid credentials" geworfen.
 
+#### import.sql
+Im ORWeb_Teamprojekt_SS17\master\ORWeb_Frontend\src\main\resources\import.sql sind die Benutzerdaten, die in die Datenbank vermutlich eingefügt werden sollten. In dieser Datei ist das Connection Profile leer und der Status "Disconnected, Auto Commit". In der READ.ME von ORWeb_Frontend kann man zu dem Eintrag "import.sql" Folgendes finden:
+
+    #### database access
+    	* while developing a embedded h2 in-memory db is used
+    	* DB Tables are user, method, solver, downloads, chart_visited
+    	* the schema is automatically created by hibernate when the application starts
+    	* the necessary initial data for the db is loaded from the [import.sql]((src/main/resources/import.sql) file
+    	* you can connect a console for the db at http://localhost:8080/consoley
+    	* credentials for the console login: **user: "sa"** / **password: "<blank>"** / **jdbc url: "jdbc:h2:mem:testdb"** 
+
+Dies ist insofern interessant, weil im pom.xml ist nur die Dependency für MariaDB (und nicht von h2) eingerichtet wurde. Auch das Verbinden zur Console http://localhost:8080/console funktioniert nicht und wirft einen Fehler mit Fehlercode 404. Im import.sql fanden wir die private E-Mail-Adresse von Stephen Beck, über welche wir ihn kontaktierten und um Hilfe fragten. Über ihm erhielten wir später Kontakt zu Markus Jäckle.
+
+#### MariaDB & .mysql_history
+Zu diesem Zeitpunkt hatten wir nur Zugriff auf mittels SSH und keine grafische Oberfläche.
+Wenn man zugreift auf den WebServer und anschließend "top" im SSH eingibt, sieht man die aktuell laufenden Prozesse auf dem WebServer. Dann kann man auf den eigenen Rechner die ORWeb-Website aufrufen und beim Login von ORWeb_SS17 sich versuchen einzuloggen. Als die Login-Request versendet wurde, taucht in top kurz der Prozess "mysqld" auf. (q drücken,um top wieder zu schließen.)
+Nach einer weiteren Recherche haben wir herausgefunden, dass der Prozess von einer MariaDB (also nicht H2 DB) ausgeht.
+Mittels SSH kann man in der Konsole Befehle ausführen (siehe <a href="https://github.com/tlau10/OR-WebSS21/wiki/Vorherige-Projektversionen/_edit#mariadb-zugriff-mittels-ssh">MariaDB Zugriff mittels SSH</a>). Es steht bei table `user` ein anderes PW für admin@orweb.de als im import.sql.<br>
+
+Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.mysql_history`-Ordner vor. 
+Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich. Im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> / Tabellenblatt OR_Web_SS17_MariaDB sind alle Passwörter aufgelistet, die wir probiert aufgelistet hatten. 
+
 #### VNC
 Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.vnc`-Ordner vor. VNC ist ähnlich wie Remote Desktop Protokoll (RDP) (Remotedesktop Verbindung /TeamViewer). Virtual Network Computing (VNC) ist eine Software, die den Bildschirminhalt eines entfernten Rechners auf einem lokalen Rechner anzeigt und im Gegenzug Tastatur- und Mausbewegungen des lokalen Rechners an den entfernten Rechner sendet. Dadurch hätte man eventuell den Sourcecode am Web-Server debuggen können. Im RZ war leider nicht bekannt, wie die Zugangsdaten für diesen VNC-Server lauten. Nach unseren erfolglosen Versuchen uns eine VNC-Verbindung herzustellen und da die Neukonfigurierung eines VNC-Servers zu viel Zeit in Anspruch nehmen würde, entschlossen wir uns, dass wir im nächsten Schritt versuchen, OR-Web lokal auf unseren eigenen Rechnern laufen zu lassen.
 
@@ -159,11 +182,6 @@ Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet
 1. Firewall Ports 5900, 5800 öffnen
 
 <i>Manual für TigerVNC:</i>	<a href="https://tigervnc.org/doc/vncviewer.html">https://tigervnc.org/doc/vncviewer.html</a>
-
-#### .mysql_history
-Loggt man sich mittels SSH/PuTTy ein und gibt den Befehl `ls -al` ein, so findet man im Verzeichnis ein `.mysql_history`-Ordner vor. 
-Hier ist eine Historie über alle eingegebenen Befehle für MariaDB ersichtlich. Im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> / Tabellenblatt OR_Web_SS17_MariaDB sind alle Passwörter aufgelistet, die wir probiert aufgelistet hatten. 
-
 **************************************************************************************************************************************
 
 ## Anleitung fürs lokale Laufenlassen von ORWeb
