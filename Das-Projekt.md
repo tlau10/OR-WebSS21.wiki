@@ -41,3 +41,50 @@ Den Sourcecode-Versionsverwaltung erfolgt mittels <a href="github.com">Github</a
 <tr><td>Node.js</td><td>14.16.0</td></tr>
 <tr><td>OS</td><td>Windows_NT x64 10.0.19042</td></tr>
 </table>
+
+# Ordnerstruktur
+ToDo
+```
++---backend													# Spring Boot framework
+|   +---.mvn
+|   |   \---wrapper
+|   +---.settings
+|   +---bin
+|   |   +---.mvn
+|   |   \---src
+|   |       +---main
+|   |       |   +---java									
+|   |       |   \---resources
+|   |       \---test
+|   +---src
+|   |   +---main
+|   |   |   +---java
+|   |   |   |   \---com
+|   |   |   |       \---orweb
+|   |   |   |           \---main
+|   |   |   |               +---Config
+|   |   |   |               +---controller
+|   |   |   |               \---Handler
+|   |   |   \---resources
+|   |   \---test
+|   |       \---java
+|   |           \---com
+|   |               \---orweb
+|   |                   \---main
+|   \---target											# enthält kompellierten Code	
++---frontend											
+|   +---node_modules				
+|   +---public											# beinhaltet Dateien, die im Downloadcenter heruntergeladen werden können und CSS
+|   |   +---Methods
+|   |   \---Solver
+|   \---src
+|       +---assets										# enthält Bilder
+|       +---plugins
+|       +---router										# enthält Pfade
+|       +---store
+|       \---views										# enthält Vue-Seiten mit HTML-Code
+|           +---Methods
+|           \---Solver
+|	    App.vue									        # wird als Template für alle anderen Vue-Seiten benutzt und enthält Navbar & Footer 
+\---orwebSpringBoot
+```
