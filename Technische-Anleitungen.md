@@ -15,6 +15,9 @@ a. Projekt öffnen in IDE<br>
 b. Terminal in IDE öffnen <br>
 c. Befehl `cd frontend` ausführen, sodass man sich dann im Ordner `...\OR-WebSS21\frontend` befindet<br>
 d. Applikation auf lokalen Server starten: `npm run serve`<br>
+e. zweites Terminal in IDE öffnen <br>
+f. Befehl `cd backend` ausführen, sodass man sich dann im Ordner `...\OR-WebSS21\backend` befindet<br>
+g. Um das Backend zu starten, den Befehl `mvn spring-boot:run` im zweiten Terminal ausführen <br>
 
 # Anleitung zum Einbinden von Methoden
 1. Im Ordner <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/src/views/Methods">views/Methods</a> ein File namens <Methodenname>.vue anlegen. Darin kann der HTML-Code eingepflegt werden.
