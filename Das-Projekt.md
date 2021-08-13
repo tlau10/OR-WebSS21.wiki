@@ -5,7 +5,7 @@ Neuer Aufbau von OR-Web unter Nutzung von Vuetify, damit dieses von künftigen T
 TODO Projektabgrenzung
 Mithilfe von Electron kann diese Software als Desktop-App umgewandelt werden.
 Teile von ORAlpha vom Teamprojekt SS2018 & ORWeb vom Teamprojekt SS2017 werden übernommen. (Falls wir ORWeb eine aktuellere Version vom Sourcecode erhalten, werden wir versuchen diesen weitestgehend zu übernehmen.)
-Die im Projekt eingepflegten HTML-Files wurden mit den folgenden Validator validiert: https://validator.w3.org/nu/#file
+Die im Projekt von uns erstellten HTML-Files (DownloadCenter, Methodenübersicht, Solverübersicht und WagnerWhitinExecute) wurden mit den folgenden Validator validiert: https://validator.w3.org/nu/#file
 
 ## Warum Vuetify?
 Folgende Gründe sprachen damals dafür, dass wir die App mithilfe von Vuetify umsetzen:
