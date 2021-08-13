@@ -140,13 +140,13 @@ Ist ein Link für Download des Benutzerhandbuches oder technischen Dokumentation
 Bei der Datenschutzerklärung wurden relevanten Punkte für die Applikation aus der <a href="
 https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung der Hochschule Konstanz</a> übernommen. Alle nicht relevanten Absätze für diese Applikation wurden im Sourcecode auskommentiert. Über des jeweiligen Absatzes ist auch eine Begründung, weshalb dieser Absatz für diese Applikation nicht zutrifft, als Kommentar hinterlegt.
 
-#Deployment Test des Spring Boot Backends
-1. Projekt auf https://www.heroku.com/ anlegen
+#Deployment Test des Spring Boot Backends auf heroku
+1. Projekt auf `https://www.heroku.com/` anlegen
 2. Git konfigurieren
-2.1 git remote add heroku gitLinkFürHerokuProjekt
-2.2 git gc --auto --prune=today --aggressive 
-2.3 git repack 
-2.4 git config --global http.postbuffer 524288000 
-2.5 git config --global pack.windowMemory 256m
+* `git remote add heroku gitLinkFürHerokuProjekt`
+* `git gc --auto --prune=today --aggressive `
+* `git repack` 
+* `git config --global http.postbuffer 524288000` 
+* `git config --global pack.windowMemory 256m`
 3. Backend Ordner auf heroku pushen (Befehl auf oberster Ordnerebene ausführen)
-git subtree push --prefix backend heroku master
+* `git subtree push --prefix backend heroku master`
