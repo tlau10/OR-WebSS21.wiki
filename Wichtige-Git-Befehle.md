@@ -33,9 +33,9 @@ Wie in <a href="https://github.com/tlau10/OR-WebSS21/wiki/Das-Projekt#organisati
 1.  Auf den <i>dev</i> Branch wechseln:
 `git checkout dev`
 2.  Neuen Branch erstellen und in diesen Branch wechseln:
-`git checkout -b <name_vom_neuen_branch>`
+`git checkout -b <name_von_neuem_branch>`
 3.  Neuen Branch auf Git pushen:
-`git push --set-upstream origin <name_vom_neuen_branch>`
+`git push --set-upstream origin <name_von_neuem_branch>`
 
 ## Noch <i>nicht</i> gepushten Branch löschen
 1. `git branch -d <name_des_zu_löschenden_Branches>`
