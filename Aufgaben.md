@@ -143,7 +143,7 @@ https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung
 #Deployment Test des Spring Boot Backends auf heroku
 1. Projekt auf `https://www.heroku.com/` anlegen
 2. Git konfigurieren
-* `git remote add heroku gitLinkFürHerokuProjekt`
+* `git remote add heroku <herokuGitLink> `
 * `git gc --auto --prune=today --aggressive `
 * `git repack` 
 * `git config --global http.postbuffer 524288000` 
