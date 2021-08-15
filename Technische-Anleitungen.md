@@ -86,6 +86,10 @@ g. Um das Backend zu starten, den Befehl `mvn spring-boot:run` im zweiten Termin
 
 5. Im Ordner <a href="https://github.com/tlau10/OR-WebSS21/tree/main/frontend/public/Solver">public/Solver</a> werden die Dateien für diese Methode, die später zum Download zur Verfügung stehen sollen, eingepflegt. Dabei sollte die folgende <a href="">Namenskonvention</a> beachtet werden.
 
-#Anleitung für Einbettung von Methode oder Solver
+# Anleitung für Einbettung von Methode oder Solver
 1. Neue Vue `<name>Execute.vue` erstellen
-2. Vue muss folgende JS Methoden enthalten:
+2. Vue muss folgende JS Methoden und Variablen enthalten:
+a. `function socket()`
+b. `function createMessage()`
+c. `function writeToScreen()`
+d. Globale Konstante `const methodenID` oder `const solverID`
