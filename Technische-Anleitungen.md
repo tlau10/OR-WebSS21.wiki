@@ -91,8 +91,7 @@ g. Um das Backend zu starten, den Befehl `mvn spring-boot:run` im zweiten Termin
 1. Neue Vue `<name>Execute.vue` erstellen
 2. Vue muss folgende JS Methoden und Variablen enthalten:<br>
 a. `function socket()`<br>
-```
-function socket() {
+`function socket() {
   let wsUri = "ws://localhost:8080/web-socket";
   let message = createMessage();
   let websocket = new WebSocket(wsUri);
@@ -106,11 +105,11 @@ function socket() {
  websocket.onclose = function () {
     websocket.close();
   };
-}
-```
-b. `function createMessage()`<br>
-Inhalt abhängig von Methode/Solver<br>
-c. `function writeToScreen()`<br>
-Inhalt abhängig von Methode/Solver<br>
-<p>d. Globale Konstante `const methodenID` oder `const solverID`
+}`
+
+<p>b. `function createMessage()`<br>
+Inhalt abhängig von Methode/Solver</p>
+<p>c. `function writeToScreen()`<br>
+Inhalt abhängig von Methode/Solver</p>
+<p>d. Globale Konstante `const methodenID` oder `const solverID`<br>
 Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können an welchen Thread Anfrage weitergeleitet werden muss</p>
