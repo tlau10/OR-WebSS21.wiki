@@ -88,7 +88,7 @@ g. Um das Backend zu starten, den Befehl `mvn spring-boot:run` im zweiten Termin
 
 # Anleitung für Einbettung von Methode oder Solver
 1. Neue Vue `<name>Execute.vue` erstellen
-2. Vue muss folgende JS Methoden und Variablen enthalten:
+2. Vue muss folgende JS Methoden und Variablen enthalten:<br>
 a. `function socket()`<br>
 b. `function createMessage()`<br>
 c. `function writeToScreen()`<br>
