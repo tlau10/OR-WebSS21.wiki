@@ -111,9 +111,9 @@ function socket() {
 
 b. `function createMessage()`<br>
 Methode soll Benutzereingabe zu einem String zusammensetzen. Genauer Inhalt abhängig von Methode/Solver<br>
-<p></p>
+
 c. `function writeToScreen()`<br>
 Methode soll die Antwort des Backend im Frontend darstellen. Genauer Inhalt abhängig von Methode/Solver<br>
-<p></p>
+
 d. Globale Konstante `const methodenID` oder `const solverID`<br>
 Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können, an welchen Thread Anfrage weitergeleitet werden muss</p>
