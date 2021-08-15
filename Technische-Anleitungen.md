@@ -113,7 +113,13 @@ b. `function createMessage()`<br>
 Methode soll Benutzereingabe zu einem String zusammensetzen. Genauer Inhalt abhängig von Methode/Solver<br>
 
 c. `function writeToScreen()`<br>
-Methode soll die Antwort des Backend im Frontend darstellen. Genauer Inhalt abhängig von Methode/Solver<br>
+Methode soll die Antwort des Backend verarbeiten und im Frontend darstellen. Genauer Inhalt abhängig von Methode/Solver<br>
 
 d. Globale Konstante `const methodenID` oder `const solverID`<br>
 Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können, an welchen Thread Anfrage weitergeleitet werden muss</p>
+
+## Backend
+1. In `backend\src\main\java\com\orweb\main\Threads\` neuen Thread `<name>Thread.java`<br>
+2. Bereits existierende Java Klassen von Methode/Solver übernehmen<br>
+a. Für Methode in `backend\src\main\java\com\orweb\main\logic\Methods `<name>.java` anlegen<br>
+b. Für Solver in `backend\src\main\java\com\orweb\main\logic\Solver`<name>.java` anlegen
