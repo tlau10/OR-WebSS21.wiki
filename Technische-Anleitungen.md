@@ -123,3 +123,4 @@ Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können, an
 2. Bereits existierende Java Klassen von Methode/Solver übernehmen<br>
 a. Für Methode in `backend\src\main\java\com\orweb\main\logic\Methods` `<name>.java` anlegen<br>
 b. Für Solver in `backend\src\main\java\com\orweb\main\logic\Solver` `<name>.java` anlegen<br>
+3. In `backend\src\main\java\com\orweb\main\Handler\WebSocketHandler.java` `switch-case` erweitern
