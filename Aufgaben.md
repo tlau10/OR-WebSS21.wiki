@@ -140,7 +140,13 @@ Ist ein Link für Download des Benutzerhandbuches oder technischen Dokumentation
 Bei der Datenschutzerklärung wurden relevanten Punkte für die Applikation aus der <a href="
 https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung der Hochschule Konstanz</a> übernommen. Alle nicht relevanten Absätze für diese Applikation wurden im Sourcecode auskommentiert. Über des jeweiligen Absatzes ist auch eine Begründung, weshalb dieser Absatz für diese Applikation nicht zutrifft, als Kommentar hinterlegt.
 
-#Deployment Test des Spring Boot Backends auf heroku
+# Einbettung von Methode/Solver
+## Verworfene Ideen
+1. Webswing<br>
+https://www.webswing.org/ <br>
+2. REST Service
+
+# Deployment Test des Spring Boot Backends auf heroku
 1. Projekt auf `https://www.heroku.com/` anlegen
 2. Git konfigurieren
 * `git remote add heroku <herokuGitLink> `
