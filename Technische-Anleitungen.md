@@ -88,10 +88,11 @@ g. Um das Backend zu starten, den Befehl `mvn spring-boot:run` im zweiten Termin
 
 # Anleitung für Einbettung von Methode oder Solver
 ## Frontend
-<p>1. Neue Vue `<name>Execute.vue` erstellen</p>
-<p>2. Vue muss folgende JS Methoden und Variablen enthalten:</p>
+1. Neue Vue `<name>Execute.vue` erstellen<br>
+2. Vue muss folgende JS Methoden und Variablen enthalten:<br>
 a. `function socket()`<br>
-```function socket() {
+```
+function socket() {
   let wsUri = "ws://localhost:8080/web-socket";
   let message = createMessage();
   let websocket = new WebSocket(wsUri);
@@ -105,7 +106,8 @@ a. `function socket()`<br>
  websocket.onclose = function () {
     websocket.close();
   };
-}```
+}
+```
 
 <p>b. `function createMessage()`<br>
 Inhalt abhängig von Methode/Solver</p>
