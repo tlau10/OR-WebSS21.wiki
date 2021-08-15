@@ -111,7 +111,9 @@ function socket() {
 
 b. `function createMessage()`<br>
 Inhalt abhängig von Methode/Solver<br>
+</p>
 c. `function writeToScreen()`<br>
 Inhalt abhängig von Methode/Solver<br>
+</p>
 d. Globale Konstante `const methodenID` oder `const solverID`<br>
 Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können an welchen Thread Anfrage weitergeleitet werden muss</p>
