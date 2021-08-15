@@ -122,4 +122,4 @@ Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können, an
 1. In `backend\src\main\java\com\orweb\main\Threads\` neuen Thread `<name>Thread.java`<br>
 2. Bereits existierende Java Klassen von Methode/Solver übernehmen<br>
 a. Für Methode in `backend\src\main\java\com\orweb\main\logic\Methods `<name>.java` anlegen<br>
-b. Für Solver in `backend\src\main\java\com\orweb\main\logic\Solver`<name>.java` anlegen
+b. Für Solver in `backend\src\main\java\com\orweb\main\logic\Solver`<name>.java` anlegen<br>
