@@ -116,7 +116,8 @@ c. `function writeToScreen()`<br>
 Methode soll die Antwort des Backend verarbeiten und im Frontend darstellen. Genauer Inhalt abhängig von Methode/Solver<br>
 
 d. Globale Konstante `const methodenID` oder `const solverID`<br>
-Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können, an welchen Thread Anfrage weitergeleitet werden muss. `methodenID/solverID;` an Anfang der Message anhängen</p>
+Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können, an welchen Thread Anfrage weitergeleitet werden muss.
+`methodenID/solverID;` an Anfang der Message anhängen</p>
 
 ## Backend
 1. In `backend\src\main\java\com\orweb\main\Threads\` neuen Thread `<name>Thread.java` anlegen <br>
