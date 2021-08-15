@@ -112,5 +112,5 @@ b. `function createMessage()`<br>
 Inhalt abhängig von Methode/Solver<br>
 c. `function writeToScreen()`<br>
 Inhalt abhängig von Methode/Solver<br>
-d. Globale Konstante `const methodenID` oder `const solverID`<br>
-<p>Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können an welchen Thread Anfrage weitergeleitet werden muss</p>
+<p>d. Globale Konstante `const methodenID` oder `const solverID`
+Nocht nicht vergebene, eindeutige ID. Um im Backend unterscheiden zu können an welchen Thread Anfrage weitergeleitet werden muss</p>
