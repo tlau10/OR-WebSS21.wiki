@@ -1,5 +1,5 @@
 # Projektziel
-Neuer Aufbau von OR-Web unter Nutzung von Vuetify, damit dieses von künftigen Teamprojekten um weitere Methoden und Solver erweitert werden kann. In diesem Projekt soll ein Solver oder eine Methode im neuen OR-Web implementiert werden.
+Neuer Aufbau von OR-Web unter Nutzung von Vuetify, damit dieses von künftigen Teamprojekten um weitere Methoden und Solver erweitert werden kann. In diesem Projekt soll ein Solver oder eine Methode im neuen OR-Web implementiert werden. Ebenso wird ein Downloadcenter in die Applikation implementiert, welche die erstellten Methoden- bzw. Solver- Programme von Methodenbank vom SS18 zur Verfügung stellt. 
 
 ## Allgemeine Informationen
 TODO Projektabgrenzung
