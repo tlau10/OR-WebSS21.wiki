@@ -156,3 +156,8 @@ https://www.webswing.org/ <br>
 * `git config --global pack.windowMemory 256m`
 3. Backend Ordner auf heroku pushen (Befehl auf oberster Ordnerebene ausführen)
 * `git subtree push --prefix backend heroku master`
+
+#Generieren einer Desktop Anwendung aus dem Vuetify Projekt
+TODO<br>
+npm install --save-dev electron@latest<br>
+npm run electron:serve
