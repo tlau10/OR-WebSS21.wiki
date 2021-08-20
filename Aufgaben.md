@@ -157,7 +157,10 @@ https://www.webswing.org/ <br>
 3. Backend Ordner auf heroku pushen (Befehl auf oberster Ordnerebene ausführen)
 * `git subtree push --prefix backend heroku master`
 
-#Generieren einer Desktop Anwendung aus dem Vuetify Projekt
-TODO<br>
-npm install --save-dev electron@latest<br>
-npm run electron:serve
+# Generieren einer Desktop Anwendung aus dem Vuetify Projekt
+1. In Vuetify Ordner wechseln<br>
+`cd frontend`<br>
+2. Aktuellste Electron Version installieren<br>
+`npm install --save-dev electron@latest`<br>
+3. Desktop Anwendung starten<br>
+`npm run electron:serve`
