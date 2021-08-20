@@ -136,8 +136,15 @@ https://stackoverflow.com/questions/63590279/how-to-download-a-file-from-firebas
 ### Ausgeblendete Icons
 Ist ein Link für Download des Benutzerhandbuches oder technischen Dokumentation nicht vorhanden, so wird das Icon ausgeblendet (Quelle: https://stackoverflow.com/questions/34469587/how-to-compare-v-if-with-a-value-in-vue-js/34472503).
 
-## Weitere aufgetretene Probleme - anfangs eingeklappte Kategorien
+## Weitere aufgetretene Probleme
+### Anfangs eingeklappte Kategorien
 Anfangs wollten wir, dass die Kategorien im Downloadcenter beim Laden der Seiten zu Beginn eingeklappt sind. Dies ist gemäß unserer Recherche nicht ohne Weiteres möglich ( siehe https://stackoverflow.com/questions/61351208/modify-default-slot-isopen-in-data-table-vuetify-2-0).  Um diese Funktionalität gewährleisten zu können, hätte man mehr Aufwand dorthinein investieren müssen. Allerdings einigten wir uns darauf, dass andere Aufgaben (wie z. B. Methodeneinbindung) eine höhere Priorität haben und wir diese fokussieren.
+
+### Zu wenig Speicherplatz
+Da wir zu wenig Speicherplatz in unser Github-Repository haben, konnten wir das Programm für ORGraphX nicht einbinden. Bei Interesse steht das Programm dafür <a href="https://bwsyncandshare.kit.edu/s/SC9K9koS8T4WDeR">hier</a> zur Verfügung.
+
+## Sonstiges
+Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "ORWeb_SS21" wurde dokumentiert, welche Solver und Methoden im Downloadcenter implementiert wurden und welche nicht.
 
 # Datenschutzerklärung
 Bei der Datenschutzerklärung wurden relevanten Punkte für die Applikation aus der <a href="
