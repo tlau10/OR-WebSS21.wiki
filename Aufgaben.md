@@ -33,7 +33,9 @@ Da wir so wenig Schnittstellen wie möglich haben wollten, entschlossen wir uns 
 # Home
 Wireframe für Home sieht wie folgt aus:
 ![Wireframe für Home](https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Wireframes/Home.png)
-Die Home bzw. Willkommensseite enthält einen Text, welcher die Applikation kurz beschreibt. Außerdem befindet sich auf der Seite auch ein Karousel (Quelle: https://vuetifyjs.com/en/components/carousels/#cycle), welches dem Nutzer eine erste Orientierung bietet und aufzeigt, wo er was findet. Dieses Karousel wurde farblich auf das Banner-Logo abgestimmt.
+Die Home bzw. Willkommensseite enthält einen Text, welcher die Applikation kurz beschreibt. Außerdem befindet sich auf der Seite auch ein Karousel (Quelle: https://vuetifyjs.com/en/components/carousels/#cycle), welches dem Nutzer eine erste Orientierung bietet und aufzeigt, wo er was findet. Dieses Karousel wurde farblich auf das Banner-Logo abgestimmt. Das Karousel dreht sich alle 6 Sekunden weiter und zeigt das nächste Item. In der Eigenschaft `intervall` kann man dies anpassen, indem man den gewünschten Wert in ms angibt.
+## Aufgetetene Probleme 
+Um die Größe des Karousels anzupassen, musste sowohl in Zeile 24 `height=350` als auch in Zeile 27 die `height=100%` gesetzt werden.
 
 # Methodenübersicht
 ## Aufbau & Gruppierung der Tabelle
@@ -52,8 +54,6 @@ Gruppierung erfolgt hier nach Kategorie der Methode.
 
 # Solverübersicht
 ## Aufbau & Gruppierung der Tabelle
-Der erste Entwurf sieht wie folgt aus: 
-TODO
 <br> 
 
 Die Solveruebersicht besteht aus einer Tabelle mit 3 Spalten:
@@ -136,9 +136,12 @@ https://stackoverflow.com/questions/63590279/how-to-download-a-file-from-firebas
 ### Ausgeblendete Icons
 Ist ein Link für Download des Benutzerhandbuches oder technischen Dokumentation nicht vorhanden, so wird das Icon ausgeblendet (Quelle: https://stackoverflow.com/questions/34469587/how-to-compare-v-if-with-a-value-in-vue-js/34472503).
 
+## Weitere aufgetretene Probleme - anfangs eingeklappte Kategorien
+Anfangs wollten wir, dass die Kategorien im Downloadcenter beim Laden der Seiten zu Beginn eingeklappt sind. Dies ist gemäß unserer Recherche nicht ohne Weiteres möglich ( siehe https://stackoverflow.com/questions/61351208/modify-default-slot-isopen-in-data-table-vuetify-2-0).  Um diese Funktionalität gewährleisten zu können, hätte man mehr Aufwand dorthinein investieren müssen. Allerdings einigten wir uns darauf, dass andere Aufgaben (wie z. B. Methodeneinbindung) eine höhere Priorität haben und wir diese fokussieren.
+
 # Datenschutzerklärung
 Bei der Datenschutzerklärung wurden relevanten Punkte für die Applikation aus der <a href="
-https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung der Hochschule Konstanz</a> übernommen. Alle nicht relevanten Absätze für diese Applikation wurden im Sourcecode auskommentiert. Über des jeweiligen Absatzes ist auch eine Begründung, weshalb dieser Absatz für diese Applikation nicht zutrifft, als Kommentar hinterlegt.
+https://www.htwg-konstanz.de/info/datenschutzerklaerung/"> Datenschutzerklärung der Hochschule Konstanz</a> übernommen. Alle nicht relevanten Absätze für diese Applikation wurden im Sourcecode auskommentiert. Über den jeweiligen Absatz ist auch eine Begründung (mit dem vorangehenden Schlagwort "HINWEIS:"), weshalb dieser Absatz für diese Applikation nicht zutrifft, als Kommentar hinterlegt.
 
 # Einbettung von Methode/Solver
 ## Verworfene Ideen
