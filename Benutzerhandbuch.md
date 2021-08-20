@@ -8,7 +8,7 @@ Auch zugehörige Software zur Methode bzw. Solver können als ZIP-Datei im Downl
 Eine detaillierte Beschreibung der Funktionalität findet siehe nächsten Abschnitte.
 
 ## Navbar
-Die Navbar (Synonym: Navigationsleiste) kann auf- und zugeklappt werden mittels Klick auf das TODO-Symbol. Sie dient zum Navigieren durch die Seiten. 
+Die Navbar (Synonym: Navigationsleiste) kann auf- und zugeklappt werden mittels Klick auf das ≡-Symbol. Sie dient zum Navigieren durch die Seiten. 
 
 Mittels Klick auf den Menüpunkt in der Navigationsleiste öffnet sich die entsprechende Seite. Im der folgenden Zeilen wird nach dem #-Symbol kurz beschrieben, was der Inhalt der jeweiligen Seite ist:
 ```
@@ -25,8 +25,8 @@ Auf der Home bzw. Willkommenseite findet man eine kurze Beschreibung zur Anwendu
 
 ## Methoden- & Solverübersicht
 Die Methodenübersicht enthält alle Methoden, die in der Applikation zur Verfügung stehen. Hingegen beinhalt die Solverübersicht alle Solver, die in der Applikation zur Verfügung stehen. Beide Seiten enthalten Name der Methode bzw. Name des Solver, Link zur Methode- bzw. Solver - Seite mit detaillierten Beschreibung und Link zum Downloadcenter.
-Der Link zur Methode- bzw. Solver - Seite mit einer detaillierten Beschreibung kann aufgerufen werden, mittels Klick auf TODO-Symbol oder auf Methoden- bzw. Solvernamen.
-Der Aufruf des Links zum Downloadcenter erfolgt mittels Klick auf TODO-Symbol.
+Der Link zur Methode- bzw. Solver - Seite mit einer detaillierten Beschreibung kann aufgerufen werden, mittels Klick auf i-Symbol oder auf Methoden- bzw. Solvernamen.
+Der Aufruf des Links zum Downloadcenter erfolgt mittels Klick auf Download-Symbol.
 Außerdem enthält sowohl Methoden- als Solverübersicht eine Suchleiste, in welcher der Suchbegriff einfach eingegeben werden kann.
 Bei Methodenübersicht kann nach Methodennamen oder nach Kategorie (z. B. Bestellmengenplanung) gesucht werden. Bei Solverübersicht kann nach Solvernamen oder nach Kategorie (z.B. Interaktive Solver) gesucht werden.
 
