@@ -1,8 +1,9 @@
 # Funktionalität
 Diese Applikation stellt Methoden und Solver zur Verfügung, die im Bereich OR verwendet werden. 
-Dabei werden Informationen in Form von ....
-	* Beschreibung, welche in der detaillierten Ansicht ersichtlich ist, wenn man die entsprechende Methode in Methodenübersicht, den entsprechenden Solver in der Solverübersicht oder Methoden/Solver im Downloadcenter auf den Methoden- bzw. Solvernamen anklickt.
-	* technischer Dokumentation und Benutzerhandbuch zur Software, welche im Downloadcenter heruntergeladen werden kann.
+Dabei werden Informationen in Form von ....<br>
+* Beschreibung, welche in der detaillierten Ansicht ersichtlich ist, wenn man die entsprechende Methode in Methodenübersicht, den entsprechenden Solver in der Solverübersicht oder Methoden/Solver im Downloadcenter auf den Methoden- bzw. Solvernamen anklickt.<br>
+* technischer Dokumentation und Benutzerhandbuch zur Software, welche im Downloadcenter heruntergeladen werden kann.<br>
+
 Auch zugehörige Software zur Methode bzw. Solver können als ZIP-Datei im Downloadcenter heruntergeladen werden, entpackt und auf dem Endnutzergerät ausgeführt werden und ggf. in der Applikation selbst gestartet werden.
 Eine detaillierte Beschreibung der Funktionalität findet siehe nächsten Abschnitte.
 
@@ -12,8 +13,8 @@ Die Navbar (Synonym: Navigationsleiste) kann auf- und zugeklappt werden mittels 
 Mittels Klick auf den Menüpunkt in der Navigationsleiste öffnet sich die entsprechende Seite. Im der folgenden Zeilen wird nach dem #-Symbol kurz beschrieben, was der Inhalt der jeweiligen Seite ist:
 ```
 .
-├── Home				# Home bzw. Willkommensseite
-├── Methodenübersicht	# enthält Liste der Methoden, Links zum Downloadcenter sowie zur detaillierten Beschreibung der Methode
+├── Home			# Home bzw. Willkommensseite
+├── Methodenübersicht	        # enthält Liste der Methoden, Links zum Downloadcenter sowie zur detaillierten Beschreibung der Methode
 ├── Solverübersicht		# enthält Liste der Solver, Links zum Downloadcenter sowie zur detaillierten Beschreibung des Solvers
 ├── Downloadcenter		# enthält technische Dokumentation, Benutzerhandbuch und Programm für Solver und Methoden, die heruntergeladen werden können
 └── Impressum					
