@@ -19,12 +19,10 @@ Mittels Klick auf den Menüpunkt in der Navigationsleiste öffnet sich die entsp
 └── Impressum					
 ```
 ## Home
-ToDo Bild
 Auf der Home bzw. Willkommenseite findet man eine kurze Beschreibung zur Anwendung.
 
 
 ## Methoden- & Solverübersicht
-ToDo Bilder
 Die Methodenübersicht enthält alle Methoden, die in der Applikation zur Verfügung stehen. Hingegen beinhalt die Solverübersicht alle Solver, die in der Applikation zur Verfügung stehen. Beide Seiten enthalten Name der Methode bzw. Name des Solver, Link zur Methode- bzw. Solver - Seite mit detaillierten Beschreibung und Link zum Downloadcenter.
 Der Link zur Methode- bzw. Solver - Seite mit einer detaillierten Beschreibung kann aufgerufen werden, mittels Klick auf TODO-Symbol oder auf Methoden- bzw. Solvernamen.
 Der Aufruf des Links zum Downloadcenter erfolgt mittels Klick auf TODO-Symbol.
@@ -32,7 +30,6 @@ Außerdem enthält sowohl Methoden- als Solverübersicht eine Suchleiste, in wel
 Bei Methodenübersicht kann nach Methodennamen oder nach Kategorie (z. B. Bestellmengenplanung) gesucht werden. Bei Solverübersicht kann nach Solvernamen oder nach Kategorie (z.B. Interaktive Solver) gesucht werden.
 
 ## Downloadcenter
-ToDO Bild
 Das Downloadcenter enthält technische Dokumentation, Benutzerhandbuch und Programm für Solver und Methoden, die heruntergeladen werden können.
 Die Tabelle im Downloadcenter enthält folgende Spalten:
 1.    Name der Methode/Solver mit Link zur detaillierten Ansicht,
@@ -50,5 +47,4 @@ Sobald das gewünschte _Programm.zip vom DownloadCenter heruntergeladen wurde, k
 https://www.giga.de/extra/java/tipps/jar-datei-oeffnen-ausfuehren-so-gehts/</a>
 
 ## Detaillierte Ansicht von Methoden / Solver
-ToDo Bild
 Auf diese Ansicht gelangt man, wenn zuvor jenen Methoden- oder Solvernamen beim Downloadcenter (oder beim Methoden- oder Solverübersicht) angeklickt wird, für die bzw. den man sich interessiert. Diese Seite enthält nähere Information zur Methode bzw. zum Solver, ein Link zum Downloadcenter sowie ggf. ein Link zum Ausführen der Methode bzw. des Solvers in der Applikation selbst.
