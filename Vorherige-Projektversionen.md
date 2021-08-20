@@ -128,6 +128,7 @@ Voraussetzung: Bestehende VPN-Verbindung
 6. Übernehmen / OK
 7. Doppelklick auf die eben eingerichtete Verknüpfung, um die Verbindung aufzubauen.
 
+
 ### MariaDB Zugriff mittels SSH
 1. `mysql -u <user> -p`	<br>
              Ersetze `<user> ` mit root  oder	orweb
@@ -236,6 +237,8 @@ Ab Version 3.7.0 wird gulp version wieder supported (Stand 27.04.2021)
 
 ### Fehler MariaDB
 https://mariadb.org/download/ <br>
+**WICHTIGER HINWEIS!**  Sollte nach der Installation dein Rechner extrem langsam starten, dann drücke Windows-Taste, gib "Dienste" ein, wähle mit der rechten Maustaste aus der Liste die MariaDB aus, klick auf Eigenschaften und wähle den Starttyp "Manuell" aus.  <br>
+
 a. Bei Installation PW von root verwenden: 3N473pP=t8cM
 
 b. "MySQLClient (MariaDB)" starten
