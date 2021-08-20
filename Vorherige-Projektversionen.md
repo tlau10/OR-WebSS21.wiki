@@ -1,7 +1,7 @@
 
 Die Version sind nach Alter absteigend geordnet.<br>
 (Älteste Version = 1. Überschrift usw.) <br>
-Notiz für zeitliche Einordnung: Ab 23.03.2021 stand uns die Methodenbank zur Verfügung. Am 13.4.2021 konnten wir auf einen Teil des Projektes (inkl. Sourcecodes) von ORWeb_SS2017 zugreifen, welche uns von Herrn Eiermann zur Verfügung gestellt wurde. Am 22.04.2021 erhielten von Herrn Önnisan wir weitere Versionen: ORAlpha_WS1516, Methodenbank_SS2018 und  Teamprojekt_WS1718. Am 26.05.2021 haben wir einen Abzug vom letzten Stand des GitRepos ORWeb_SS2017 von Markus Jäckle erhalten.
+Notiz für zeitliche Einordnung: Ab 23.03.2021 stand uns die Methodenbank zur Verfügung. Am 13.4.2021 konnten wir auf einen Teil des Projektes (inkl. Sourcecodes) von ORWeb_SS2017 zugreifen, welche uns von Herrn Eiermann zur Verfügung gestellt wurde. Am 22.04.2021 erhielten von Herrn Önnisan wir weitere Versionen: ORAlpha_WS1516, Methodenbank_SS2018 und  Teamprojekt_WS1718. Am 26.05.2021 haben wir einen Abzug vom letzten Stand des GitRepos ORWeb_SS2017 von Markus Jäckle erhalten. Alle Projektversionen können hier gedownloadet werden: https://bwsyncandshare.kit.edu/s/ZkmsbYKNteArwZK (Anmeldung:  "HTWG Konstanz" / eigener Hochschul-Acc + eigenes PW). 
 
 # Methodenbank
 Die <a href="https://github.com/tlau10/Methodenbank">Methodenbank</a> wurde uns anfangs zur Verfügung gestellt. 
@@ -19,11 +19,8 @@ Auch für Methoden wurde eine Analyse im Tabellenblatt "Methodenbank_ALT_Methode
 * In welcher Programmiersprache wurde die Methode geschrieben?
 * Gibt es sonstige Auffälligkeiten?
 
-[TODO Verlinkung zu Methodenbank]: <> (Kommentar)
-
 # ORAlpha_WS1516
-[TODO Verlinkung zu ORAlpha_WS1516]: <> (Kommentar)
-Bei diesem Projekt hatten wir uns nur in den Sourcecode eingelesen.
+Bei diesem Projekt <a href="https://bwsyncandshare.kit.edu/s/CY7j5X5mwFGg9JN">ORAlpha_WS1516</a> hatten wir uns nur in den Sourcecode eingelesen.
 
 # ORWeb_Teamprojekt_SS17
 Einen weiteren Überblick ist im Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/5e7d4e2f34ddc99033c6cf4cee1ac7827a95a2cd/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> in Tabellenblätter "OR_Web_SS17" sowie "OR_Web_SS17_MariaDB" ersichtlich. Auch gibt es hierzu eine <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/SS17_ORWeb_technisches_Handbuch.pdf">technische Dokumentation</a>. Das ORWeb_Teamprojekt_SS17 inkl. Sourcecode steht <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Vorherige%20Projekte/ORWeb_Teamprojekt_SS17.zip">hier</a>als ZIP-Datei zum Download zur Verfügung.
@@ -277,11 +274,7 @@ https://www.torsten-horn.de/techdocs/jee-tomcat-eclipse.htm<br>
 https://crunchify.com/tomcat-starts-but-home-page-does-not-open-on-browser-with-url-http-localhost8080/
 
 # Teamprojekt_WS1718
-Von diesem Projekt ist nur Dokumentation vorhanden, aber wir erhielten dazu kein Sourcecode.
-
-[TODO Verlinkung zu Doku]: <> (Kommentar)
+Von diesem Projekt <a href="https://bwsyncandshare.kit.edu/s/HQ7ANtftDQcn8iN">Teamprojekt_WS1718</a> ist nur Dokumentation vorhanden, aber wir erhielten dazu kein Sourcecode.
 
 # MethodenbankSS18
-Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und ob dazugehörige Dokumentation vorhanden ist oder fehlt.
-
-[TODO Verlinkung zu MethodenbankSS18]: <> (Kommentar)
+Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "OR_AlphaSS18" wurde dokumentiert, welche Solver und Methoden ausführbar bzw. nicht ausführbar sind und ob dazugehörige Dokumentation vorhanden ist oder fehlt. Der Sourcecode von diesem Projekt ist <a href="https://bwsyncandshare.kit.edu/s/MSHXabPZtAaNfLT">hier</a> auffindbar.
