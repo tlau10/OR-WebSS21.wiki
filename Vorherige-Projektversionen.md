@@ -1,7 +1,7 @@
 
 Die Version sind nach Alter absteigend geordnet.<br>
 (Älteste Version = 1. Überschrift usw.) <br>
-Notiz für zeitliche Einordnung: Ab 23.03.2021 stand uns die Methodenbank zur Verfügung. Am 13.4.2021 konnten wir auf einen Teil des Projektes (inkl. Sourcecodes) von ORWeb_SS2017 zugreifen, welche uns von Herrn Eiermann zur Verfügung gestellt wurde. Am 22.04.2021 erhielten von Herrn Önnisan wir weitere Versionen: ORAlpha_WS1516, Methodenbank_SS2018 und  Teamprojekt_WS1718. Am 26.05.2021 haben wir einen Abzug vom letzten Stand des GitRepos ORWeb_SS2017 von Markus Jäckle erhalten. Alle Projektversionen können hier gedownloadet werden: https://bwsyncandshare.kit.edu/s/ZkmsbYKNteArwZK (Anmeldung:  "HTWG Konstanz" / eigener Hochschul-Acc + eigenes PW). 
+Notiz für zeitliche Einordnung: Ab 23.03.2021 stand uns die Methodenbank zur Verfügung. Am 13.4.2021 konnten wir auf einen Teil des Projektes (inkl. Sourcecodes) von ORWeb_SS2017 zugreifen, welche uns von Herrn Eiermann zur Verfügung gestellt wurde. Am 22.04.2021 erhielten von Herrn Önnisan wir weitere Versionen: ORAlpha_WS1516, Methodenbank_SS2018 und  Teamprojekt_WS1718. Am 26.05.2021 haben wir einen Abzug vom letzten Stand des GitRepos ORWeb_SS2017 von Markus Jäckle erhalten. Alle Projektversionen können hier gedownloadet werden: https://bwsyncandshare.kit.edu/s/ZkmsbYKNteArwZK (Anmeldung:  Mitglied im bwSync&Share-Verbund /"HTWG Konstanz" / Proceed / eigener Hochschul-Acc + eigenes PW). 
 
 # Methodenbank
 Die <a href="https://github.com/tlau10/Methodenbank">Methodenbank</a> wurde uns anfangs zur Verfügung gestellt. 
