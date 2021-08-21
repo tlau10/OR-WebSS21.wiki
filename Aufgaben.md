@@ -143,8 +143,11 @@ Anfangs wollten wir, dass die Kategorien im Downloadcenter beim Laden der Seiten
 ### Zu wenig Speicherplatz
 Da wir zu wenig Speicherplatz in unser Github-Repository haben, konnten wir das Programm für ORGraphX nicht einbinden. Bei Interesse steht das Programm dafür <a href="https://bwsyncandshare.kit.edu/s/SC9K9koS8T4WDeR">hier</a> zur Verfügung.
 
+### Anpassung Pfad für externe verwendete Solver von Methoden
+Wie auch im <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> / Tabellenblatt ORWeb_SS21 erklärt: Bei den Methoden sind Solver, die für diese Methode benötigt werden, teilweise im Code (Verknüpfung Solver nichtbenötigt) , teilweise im Unterordner "Solver" von Methode (Solver in ZIP) und teilweise als Referenz zu den Oberordner "Solver" extern in einer paths.ini ausgelagert. Für Letzteres wurde immer die zugehörigen Solver sowie eine README.txt im ZIP beigelegt, um zu erklären, wie man den Solverpfad richtig konfiguriert. 
+
 ## Sonstiges
-Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "ORWeb_SS21" wurde dokumentiert, welche Solver und Methoden im Downloadcenter implementiert wurden und welche nicht.
+Im  Excel-Sheet <a href="https://github.com/tlau10/OR-WebSS21/blob/dev-dokumentation/documentation/Refactoring%20OR-Software%20-%20%C3%9Cbersicht.xlsx">Refactoring OR-Software</a> im Tabellenblatt "ORWeb_SS21" wurde dokumentiert, welche Solver und Methoden im Downloadcenter implementiert wurden und welche nicht. Grundsätzlich werden in der Applikation die nativen Methoden (nicht die Web-Methoden) von Kategorie A aus der Methodenbank vom SS2018 bereitgestellt.
 
 # Datenschutzerklärung
 Bei der Datenschutzerklärung wurden relevanten Punkte für die Applikation aus der <a href="
