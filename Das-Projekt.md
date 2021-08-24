@@ -1,11 +1,5 @@
 # Projektziel
-Neuer Aufbau von OR-Web unter Nutzung von Vuetify, damit dieses von künftigen Teamprojekten um weitere Methoden und Solver erweitert werden kann. In diesem Projekt soll ein Solver oder eine Methode im neuen OR-Web implementiert werden. Ebenso wird ein Downloadcenter in die Applikation implementiert, welche die erstellten Methoden- bzw. Solver- Programme von Methodenbank vom SS18 zur Verfügung stellt. 
-
-## Allgemeine Informationen
-TODO Projektabgrenzung
-Mithilfe von Electron kann diese Software als Desktop-App umgewandelt werden.
-Teile von ORAlpha vom Teamprojekt SS2018 & ORWeb vom Teamprojekt SS2017 werden übernommen. (Falls wir ORWeb eine aktuellere Version vom Sourcecode erhalten, werden wir versuchen diesen weitestgehend zu übernehmen.)
-Die im Projekt von uns erstellten HTML-Files (DownloadCenter, Methodenübersicht, Solverübersicht und WagnerWhitinExecute) wurden mit den folgenden Validator validiert: https://validator.w3.org/nu/#file
+Neuer Aufbau von OR-Web unter Nutzung von Vuetify, damit dieses von künftigen Teamprojekten um weitere Methoden und Solver erweitert werden kann. In diesem Projekt soll ein Solver oder eine Methode im neuen OR-Web implementiert werden. Ebenso wird ein Downloadcenter in die Applikation implementiert, welche die erstellten Methoden- bzw. Solver- Programme von Methodenbank vom SS18 zur Verfügung stellt. Mithilfe von Electron kann diese Software als Desktop-App umgewandelt werden.
 
 ## Warum Vuetify?
 Folgende Gründe sprachen damals dafür, dass wir die App mithilfe von Vuetify umsetzen:
@@ -21,7 +15,6 @@ Folgende Gründe sprachen damals dafür, dass wir die App mithilfe von Vuetify u
 
 ## Projektumfang (Projectscope)
 Der Projektumfang wird in <a href="https://github.com/tlau10/OR-WebSS21/projects/1">Projects/ORWeb</a> beschrieben.
-TODO Projektumfang genauer ausführen 
 
 # Organisation
 Das Projekt wird agil organisiert.
