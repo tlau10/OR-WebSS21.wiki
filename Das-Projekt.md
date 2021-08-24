@@ -43,20 +43,13 @@ Den Sourcecode-Versionsverwaltung erfolgt mittels <a href="github.com">Github</a
 </table>
 
 # Ordnerstruktur
-ToDo
+
 ```
-+---backend													# Spring Boot framework
++---backend					
 |   +---.mvn
-|   |   \---wrapper
 |   +---.settings
 |   +---bin
-|   |   +---.mvn
-|   |   \---src
-|   |       +---main
-|   |       |   +---java									
-|   |       |   \---resources
-|   |       \---test
-|   +---src
+|   +---src					# enthält Controller-, Handler-, Logik- und Thread-Klassen
 |   |   +---main
 |   |   |   +---java
 |   |   |   |   \---com
@@ -64,27 +57,30 @@ ToDo
 |   |   |   |           \---main
 |   |   |   |               +---Config
 |   |   |   |               +---controller
-|   |   |   |               \---Handler
+|   |   |   |               +---Handler
+|   |   |   |               +---logic
+|   |   |   |               |   \---Methods
+|   |   |   |               \---Threads
 |   |   |   \---resources
 |   |   \---test
-|   |       \---java
-|   |           \---com
-|   |               \---orweb
-|   |                   \---main
-|   \---target											# enthält kompellierten Code	
-+---frontend											
-|   +---node_modules				
-|   +---public											# beinhaltet Dateien, die im Downloadcenter heruntergeladen werden können und CSS
-|   |   +---Methods
-|   |   \---Solver
-|   \---src
-|       +---assets										# enthält Bilder
-|       +---plugins
-|       +---router										# enthält Pfade
-|       +---store
-|       \---views										# enthält Vue-Seiten mit HTML-Code
-|           +---Methods
-|           \---Solver
-|	    App.vue									        # wird als Template für alle anderen Vue-Seiten benutzt und enthält Navbar & Footer 
-\---orwebSpringBoot
+|   \---target					# enthält kompellierten Code
++---documentation				# enthält relevante Dateien für Dokumentation (https://github.com/tlau10/OR-WebSS21/wiki)
+|   +---Vorherige Projekte
+|   \---Wireframes
+\---frontend
+    +---node_modules
+    +---public					# enthält Dateien, die im Downloadcenter heruntergeladen werden können
+    |   +---Methods
+    |   \---Solver
+	index.html				# ist ein Template, in der <head> und <body> inkl. App.vue eingebunden wird
+    \---src
+        +---assets				# enthält Bilder und CSS
+        |   \---css
+        +---plugins
+        +---router				# enthält Pfade fürs Routing
+        +---store
+        \---views				# enthält Vue-Seiten mit HTML-Code
+            +---Methods
+            \---Solver
+	    App.vue				# wird als Template für alle anderen Vue-Seiten benutzt und enthält Navbar & Footer
 ```
