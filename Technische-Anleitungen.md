@@ -3,7 +3,7 @@
 1. Git clonen<br>
 a. Terminal öffnen: WINDOWS-Taste / "cmd" eingeben <br>
 b. Zum Pfad navigieren, wo Git-Repository abgelegt werden soll <br>
-c. `git clone git@github.com:tlau10/OR-WebSS21.git`<br>
+c. `git clone https://github.com/tlau10/OR-WebSS21.git`<br>
 
 2. Konfigurationen für Vuetify<br>
 a.Nodejs LTS installieren: <a href=https://nodejs.org/en/>https://nodejs.org/en/</a> <br>
@@ -11,11 +11,11 @@ b.vue cli installieren (cmd als Admin ausführen): `npm install -g @vue/cli`<br>
 c.Dependencies installieren (im Projektverzeichnis ausführen): `npm install`<br>
 
 3. Lokalen Server starten<br>
-a. Projekt öffnen in IDE<br>
-b. Terminal in IDE öffnen <br>
+a. Projekt öffnen in IDE (z.B. Visual Studio Code) <br>
+b. Terminal in IDE öffnen (in Visual Studio Code mittels Shortcut: Strg+ Shift + ö)<br>
 c. Befehl `cd frontend` ausführen, sodass man sich dann im Ordner `...\OR-WebSS21\frontend` befindet<br>
 d. Applikation auf lokalen Server starten: `npm run serve`<br>
-e. zweites Terminal in IDE öffnen <br>
+e. zweites Terminal in IDE öffnen (in Visual Studio Code mittels Shortcut: Strg+ Shift + ö) <br>
 f. Befehl `cd backend` ausführen, sodass man sich dann im Ordner `...\OR-WebSS21\backend` befindet<br>
 g. Um das Backend zu starten, den Befehl `mvn spring-boot:run` im zweiten Terminal ausführen <br>
 
